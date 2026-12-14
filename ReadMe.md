@@ -1,7 +1,5 @@
 # Paser
 
-![Paser logo](logo.webp)
-
 ![Paser demo: a docs page becomes clean Markdown, a question returns only the answering section, and benchmark results against 10 tools](assets/paser-demo.gif)
 
 Paser lets AI agents read any website as clean, LLM-ready **Markdown**. It follows the approach of [microsoft/markitdown](https://github.com/microsoft/markitdown): pluggable converters, a small Python API, a CLI and an MCP server. On top of that it adds what web crawling needs:
