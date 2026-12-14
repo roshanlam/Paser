@@ -1,4 +1,8 @@
-requests
-beautifulsoup4
-selenium
-webdriver_manager
+requests>=2.28
+beautifulsoup4>=4.11
+markdownify>=0.13
+# optional
+lxml>=4.9            # faster HTML parsing
+playwright>=1.40     # JavaScript-heavy pages (then run: playwright install chromium)
+pdfminer.six>=20221105  # PDFs
+mcp>=1.2             # `paser mcp` server

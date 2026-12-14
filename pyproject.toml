@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paser"
+version = "0.2.0"
+description = "Read any website or document as clean, LLM-ready Markdown, built for agentic crawlers."
+readme = "ReadMe.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+    "requests>=2.28",
+    "beautifulsoup4>=4.11",
+    "markdownify>=0.13",
+]
+
+[project.optional-dependencies]
+browser = ["playwright>=1.40"]
+pdf = ["pdfminer.six>=20221105"]
+mcp = ["mcp>=1.2"]
+fast = ["lxml>=4.9"]
+office = ["markitdown[all]>=0.1"]
+all = ["paser[browser,pdf,mcp,fast]"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+paser = "paser.cli:main"
+paser-mcp = "paser.mcp_server:main"
+
+[tool.setuptools.packages.find]
+include = ["paser*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
