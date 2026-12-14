@@ -1,0 +1,12 @@
+TOTAL paser (before fixes, commit 01b48df): facts 15/24 = 62%   noise leaked 6/22 = 27%   total tokens 40309
+TOTAL paser: facts 24/24 = 100%   noise leaked 2/22 = 9%   total tokens 78912
+TOTAL markitdown: facts 24/24 = 100%   noise leaked 21/22 = 95%   total tokens 96458
+TOTAL trafilatura: facts 23/24 = 96%   noise leaked 4/22 = 18%   total tokens 73866
+TOTAL crawl4ai: facts 23/24 = 96%   noise leaked 9/22 = 41%   total tokens 80665
+TOTAL readability-lxml: facts 17/24 = 71%   noise leaked 1/22 = 5%   total tokens 52874
+TOTAL newspaper4k: facts 16/24 = 67%   noise leaked 1/22 = 5%   total tokens 29543
+TOTAL html2text: facts 24/24 = 100%   noise leaked 22/22 = 100%   total tokens 114503
+TOTAL goose3: facts 14/24 = 58%   noise leaked 2/22 = 9%   total tokens 20603
+TOTAL inscriptis: crashed on hn2 (TableOutputLimitError: table would render 2.3M characters)
+TOTAL html-to-markdown: facts 24/24 = 100%   noise leaked 16/22 = 73%   total tokens 112835
+TOTAL jina-reader: facts 24/24 = 100%   noise leaked 22/22 = 100%   total tokens 129105

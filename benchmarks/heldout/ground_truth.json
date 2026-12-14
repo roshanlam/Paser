@@ -1,0 +1,53 @@
+{
+  "_about": "Held-out validation pages, not part of the benchmark. Written from the visible text before any code change, to check that Paser's improvements generalise instead of fitting the 11 benchmark pages.",
+  "pages": {
+    "books2": {
+      "facts": ["£53.74", "Nan King, an oyster girl", "90fa61229261140a"],
+      "noise": ["We love being scraped", "Products you recently viewed"]
+    },
+    "danluu": {
+      "facts": ["cocktail-party level knowledge of a field",
+                "But Hillel interviewed a civil engineer who said that they had to move a bridge",
+                "A fast reader can read the texts one reads for most technical degrees in maybe 40-100 hours"],
+      "noise": ["The container throttling problem", "Mastodon"]
+    },
+    "fastapi_docs": {
+      "facts": ["The simplest FastAPI file could look like this", "Run the development server using the command"],
+      "noise": ["FastAPI and friends", "The FastAPI trademark is owned by", "Zensical"]
+    },
+    "github_issue": {
+      "facts": ["Testing CI"],
+      "noise": ["Secret scanning and leak prevention", "Manage cookies", "Suggestions cannot be applied while the pull request is queued to merge"]
+    },
+    "gnu": {
+      "facts": ["The freedom to run the program as you", "It is acceptable for a free license to specify which jurisdiction's"],
+      "noise": ["Please help us reach our goal of", "Please send general FSF & GNU inquiries to"]
+    },
+    "hn2": {
+      "facts": ["Remembering that I'll be dead soon is the most important tool",
+                "I keep waiting to hear from Woz", "there are no pockets in a shroud"],
+      "noise": ["Consider applying for YC", "Applications are open till"]
+    },
+    "lobsters": {
+      "facts": ["the utility of code isn't reducible to just being something a computer can execute",
+                "drowned in custom lisps",
+                "This is a very well-written essay and I wouldn't want to ruin it"],
+      "noise": ["Moderation Log"]
+    },
+    "mdn2": {
+      "facts": ["creates a new array containing the square roots of the numbers in the first array",
+                "The callback can have side effects"],
+      "noise": ["Skip to search", "Website Privacy Notice", "Community Participation Guidelines"]
+    },
+    "react_docs": {
+      "facts": ["Imagine that you already have a JSON API and a mockup from a designer",
+                "Props are a way of passing data from parent to child"],
+      "noise": ["Meet the Team", "Docs Contributors"]
+    },
+    "tailwind_blog": {
+      "facts": ["we just tagged Tailwind CSS v4.0", "We've also added support for max-width container queries",
+                "We've finally added APIs for doing 3D transforms"],
+      "noise": ["Hero Patterns", "Trademark Policy"]
+    }
+  }
+}

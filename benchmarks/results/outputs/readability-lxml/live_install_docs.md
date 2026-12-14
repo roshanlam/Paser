@@ -1,0 +1,146 @@
+# Installation | uv
+
+Install uv with our standalone installers or your package manager of choice.
+
+uv provides a standalone installer to download and install uv:
+
+macOS and LinuxWindows
+
+Use `curl` to download the script and execute it with `sh`:
+
+```
+$ curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+If your system doesn't have `curl`, you can use `wget`:
+
+```
+$ wget -qO- https://astral.sh/uv/install.sh | sh
+```
+
+Request a specific version by including it in the URL:
+
+```
+$ curl -LsSf https://astral.sh/uv/0.13.15/install.sh | sh
+```
+
+Use `irm` to download the script and execute it with `iex`:
+
+```
+PS> powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+```
+
+Changing the
+[execution policy](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.4#powershell-execution-policies)
+allows running a script from the internet.
+
+Request a specific version by including it in the URL:
+
+```
+PS> powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/0.13.15/install.ps1 | iex"
+```
+
+Tip
+
+The installation script may be inspected before use:
+
+Alternatively, the installer or binaries can be downloaded directly from
+[GitHub](https://docs.astral.sh/uv/getting-started/installation/#github-releases).
+
+See the reference documentation on the [installer](https://docs.astral.sh/uv/reference/installer/) for details on
+customizing your uv installation.
+
+For convenience, uv is published to [PyPI](https://pypi.org/project/uv/).
+
+If installing from PyPI, we recommend installing uv into an isolated environment, e.g., with `pipx`:
+
+However, `pip` can also be used:
+
+Note
+
+uv ships with prebuilt distributions (wheels) for many platforms; if a wheel is not available
+for a given platform, uv will be built from source, which requires a Rust toolchain. See the
+[contributing setup guide](https://github.com/astral-sh/uv/blob/main/CONTRIBUTING.md#setup) for
+details on building uv from source.
+
+uv is available in the core Homebrew packages.
+
+uv is available via [MacPorts](https://ports.macports.org/port/uv/).
+
+uv is available via [WinGet](https://winstall.app/apps/astral-sh.uv).
+
+```
+$ winget install --id=astral-sh.uv  -e
+```
+
+uv is available via [Scoop](https://scoop.sh/#/apps?q=uv).
+
+uv provides a Docker image at
+[`ghcr.io/astral-sh/uv`](https://github.com/astral-sh/uv/pkgs/container/uv).
+
+See our guide on [using uv in Docker](https://docs.astral.sh/uv/guides/integration/docker/) for more details.
+
+uv release artifacts can be downloaded directly from
+[GitHub Releases](https://github.com/astral-sh/uv/releases).
+
+Each release page includes binaries for all supported platforms as well as instructions for using
+the standalone installer via `github.com` instead of `astral.sh`.
+
+uv is available via [crates.io](https://crates.io).
+
+```
+$ cargo install --locked uv
+```
+
+Note
+
+This method builds uv from source, which requires a compatible Rust toolchain.
+
+When uv is installed via the standalone installer, it can update itself on-demand:
+
+Tip
+
+Updating uv will re-run the installer and can modify your shell profiles. To disable this
+behavior, set `UV_NO_MODIFY_PATH=1`.
+
+When another installation method is used, self-updates are disabled. Use the package manager's
+upgrade method instead. For example, with `pip`:
+
+```
+$ pip install --upgrade uv
+```
+
+Tip
+
+You can run `echo $SHELL` to help you determine your shell.
+
+To enable shell autocompletion for uv commands, run one of the following:
+
+To enable shell autocompletion for uvx, run one of the following:
+
+Then restart the shell or source the shell config file.
+
+If you need to remove uv from your system, follow these steps:
+
+1. Clean up stored data (optional):
+
+   ```
+   $ uv cache clean
+   $ rm -r "$(uv python dir)"
+   $ rm -r "$(uv tool dir)"
+   ```
+
+   Tip
+
+   Before removing the binaries, you may want to remove any data that uv has stored. See the
+   [storage reference](https://docs.astral.sh/uv/reference/storage/) for details on where uv stores data.
+2. Remove the uv, uvx, and uvw binaries:
+
+   Note
+
+   Prior to 0.5.0, uv was installed into `~/.cargo/bin`. The binaries can be removed from there
+   to uninstall. Upgrading from an older version will not automatically remove the binaries
+   from `~/.cargo/bin`.
+
+See the [first steps](https://docs.astral.sh/uv/getting-started/first-steps/) or jump straight to the [guides](https://docs.astral.sh/uv/guides/) to
+start using uv.

@@ -1,0 +1,4204 @@
+{
+ "paser": {
+  "wikipedia": {
+   "error": null,
+   "seconds": 0.06924908299697563,
+   "tokens": 17271,
+   "facts": {
+    "is an Internet bot that systematically browses the World Wide Web": true,
+    "also known as the robots.txt protocol that is a standard for administrators": true,
+    "The MercatorWeb crawler follows an adaptive politeness policy": true,
+    "is a distributed, modular crawler similar to Mercator but written in C++": true
+   },
+   "noise": {
+    "Create account": false,
+    "Cookie statement": false,
+    "Afrikaans": false,
+    "Legal & safety contacts": false
+   },
+   "structure": {
+    "headings": true,
+    "tables": false
+   },
+   "qa": [
+    {
+     "q": "What politeness policy does the Mercator web crawler follow?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "What is the robots exclusion protocol?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 0.0643956660060212,
+   "tokens": 8207,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": true,
+    "Subclass of ValueError with the following additional attributes": true,
+    "The start index of doc where parsing failed": true,
+    "When the data being deserialized is not a valid JSON document": true
+   },
+   "noise": {
+    "Report a bug": false,
+    "The Python Software Foundation is a non-profit corporation": false,
+    "Please donate": false,
+    "Created using Sphinx": false
+   },
+   "structure": {
+    "headings": true,
+    "tables": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "What attributes does JSONDecodeError have?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "What exception is raised when the data being deserialized is not valid JSON?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "github_readme": {
+   "error": null,
+   "seconds": 0.04216037504374981,
+   "tokens": 6287,
+   "facts": {
+    "MarkItDown is a lightweight Python utility for converting various files to Markdown": true,
+    "MarkItDown requires Python 3.10 through 3.14": true,
+    "MarkItDown also supports 3rd-party plugins": true,
+    "must not cause confusion or imply Microsoft sponsorship": true
+   },
+   "noise": {
+    "Repository hosting, code review, and collaboration": false,
+    "Secret scanning and leak prevention": false,
+    "CI/CD and automation": false,
+    "Footer navigation": false
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "Which Python versions does MarkItDown require?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "How do I list installed MarkItDown plugins?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "mdn": {
+   "error": null,
+   "seconds": 0.041896415990777314,
+   "tokens": 6814,
+   "facts": {
+    "arguments for the directives are integers and are therefore not enclosed in quote characters": true,
+    "tells a cache that the response is immutable while it's fresh": true,
+    "Cache-Control: max-age=604800, stale-while-revalidate=86400": true
+   },
+   "noise": {
+    "Skip to search": false,
+    "Community Participation Guidelines": false,
+    "Responsive images": false,
+    "Portions of this content are": false
+   },
+   "structure": {
+    "headings": true,
+    "tables": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "What does the immutable Cache-Control directive do?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Example of stale-while-revalidate Cache-Control header",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "essay": {
+   "error": null,
+   "seconds": 0.03963687497889623,
+   "tokens": 16787,
+   "facts": {
+    "If you collected lists of techniques for doing great work in a lot of different fields": true,
+    "The first step is to decide what to work on": true,
+    "A really good question is a partial discovery": true,
+    "It may be helpful always to walk or run the same route": true
+   },
+   "noise": {},
+   "structure": {},
+   "qa": [
+    {
+     "q": "What three qualities should the work you choose have?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Why walk or run the same route?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 0.0027316250489093363,
+   "tokens": 396,
+   "facts": {
+    "\u00a351.77": true,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": true,
+    "In stock (22 available)": true
+   },
+   "noise": {
+    "We love being scraped": false
+   },
+   "structure": {
+    "headings": true,
+    "tables": true
+   },
+   "qa": [
+    {
+     "q": "What is the UPC of the book?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "How many copies are available in stock?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "forum": {
+   "error": null,
+   "seconds": 0.11048691702308133,
+   "tokens": 8685,
+   "facts": {
+    "My YC app: Dropbox - Throw away your USB drive": true,
+    "mounting it locally with curlftpfs": true,
+    "EXACTLY what I was thinking ashu": true,
+    "The Coda guys asked this question nearly 20 years ago": true
+   },
+   "noise": {
+    "Consider applying for YC": false,
+    "Applications are open till": false
+   },
+   "structure": {},
+   "qa": [
+    {
+     "q": "Which tool can mount an FTP account locally on Linux?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Who asked this question nearly 20 years ago?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "rfc": {
+   "error": null,
+   "seconds": 0.7168066669837572,
+   "tokens": 113571,
+   "facts": {
+    "The Hypertext Transfer Protocol (HTTP) is a stateless application-level protocol": true,
+    "The 304 (Not Modified) status code indicates that a conditional GET or HEAD request has been received": true,
+    "was an April 1 RFC that lampooned the various ways HTTP was abused": true
+   },
+   "noise": {},
+   "structure": {
+    "headings": true,
+    "tables": true
+   },
+   "qa": [
+    {
+     "q": "Why can the 418 status code not be used?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "What does the 304 Not Modified status code indicate?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 0.021340375009458512,
+   "tokens": 1573,
+   "facts": {
+    "https://astral.sh/uv/install.sh": true,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "noise": {
+    "Material for MkDocs": false,
+    "Back to top": false
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "How do I install uv with Homebrew?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "How do I uninstall uv and clean up stored data?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 0.05089070799294859,
+   "tokens": 2949,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": true,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "noise": {
+    "Subscribe to receive notifications": false,
+    "Under attack?": false,
+    "Domain name search": false,
+    "Privacy Week": false
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "How much does converting this blog post to markdown reduce token usage?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which Cloudflare plans can enable Markdown for Agents?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "postgres_docs": {
+   "error": null,
+   "seconds": 0.02952400001231581,
+   "tokens": 6989,
+   "facts": {
+    "provides the index methods B-tree, hash, GiST, SP-GiST, GIN, and BRIN": true,
+    "B-trees use a default fillfactor of 90": true,
+    "Only B-tree currently supports unique indexes": true
+   },
+   "noise": {
+    "Your account": false,
+    "PostgreSQL 19 Released!": false,
+    "If you see anything in the documentation that is not correct": false
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "What is the default fillfactor for B-tree indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which index method supports unique indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  }
+ },
+ "markitdown": {
+  "wikipedia": {
+   "error": null,
+   "seconds": 0.05653495801379904,
+   "tokens": 21057,
+   "facts": {
+    "is an Internet bot that systematically browses the World Wide Web": true,
+    "also known as the robots.txt protocol that is a standard for administrators": true,
+    "The MercatorWeb crawler follows an adaptive politeness policy": true,
+    "is a distributed, modular crawler similar to Mercator but written in C++": true
+   },
+   "noise": {
+    "Create account": false,
+    "Cookie statement": false,
+    "Afrikaans": false,
+    "Legal & safety contacts": false
+   },
+   "structure": {
+    "headings": true,
+    "tables": true
+   },
+   "qa": [
+    {
+     "q": "What politeness policy does the Mercator web crawler follow?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What is the robots exclusion protocol?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 0.03612466697813943,
+   "tokens": 9901,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": true,
+    "Subclass of ValueError with the following additional attributes": true,
+    "The start index of doc where parsing failed": true,
+    "When the data being deserialized is not a valid JSON document": true
+   },
+   "noise": {
+    "Report a bug": true,
+    "The Python Software Foundation is a non-profit corporation": true,
+    "Please donate": true,
+    "Created using Sphinx": true
+   },
+   "structure": {
+    "headings": true,
+    "tables": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "What attributes does JSONDecodeError have?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What exception is raised when the data being deserialized is not valid JSON?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "github_readme": {
+   "error": null,
+   "seconds": 0.0438774159993045,
+   "tokens": 8084,
+   "facts": {
+    "MarkItDown is a lightweight Python utility for converting various files to Markdown": true,
+    "MarkItDown requires Python 3.10 through 3.14": true,
+    "MarkItDown also supports 3rd-party plugins": true,
+    "must not cause confusion or imply Microsoft sponsorship": true
+   },
+   "noise": {
+    "Repository hosting, code review, and collaboration": true,
+    "Secret scanning and leak prevention": true,
+    "CI/CD and automation": true,
+    "Footer navigation": true
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "Which Python versions does MarkItDown require?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "How do I list installed MarkItDown plugins?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "mdn": {
+   "error": null,
+   "seconds": 0.04138545802561566,
+   "tokens": 17465,
+   "facts": {
+    "arguments for the directives are integers and are therefore not enclosed in quote characters": true,
+    "tells a cache that the response is immutable while it's fresh": true,
+    "Cache-Control: max-age=604800, stale-while-revalidate=86400": true
+   },
+   "noise": {
+    "Skip to search": true,
+    "Community Participation Guidelines": true,
+    "Responsive images": true,
+    "Portions of this content are": true
+   },
+   "structure": {
+    "headings": true,
+    "tables": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "What does the immutable Cache-Control directive do?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Example of stale-while-revalidate Cache-Control header",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "essay": {
+   "error": null,
+   "seconds": 0.013248624978587031,
+   "tokens": 16942,
+   "facts": {
+    "If you collected lists of techniques for doing great work in a lot of different fields": true,
+    "The first step is to decide what to work on": true,
+    "A really good question is a partial discovery": true,
+    "It may be helpful always to walk or run the same route": true
+   },
+   "noise": {},
+   "structure": {},
+   "qa": [
+    {
+     "q": "What three qualities should the work you choose have?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Why walk or run the same route?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 0.0033327499986626208,
+   "tokens": 444,
+   "facts": {
+    "\u00a351.77": true,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": true,
+    "In stock (22 available)": true
+   },
+   "noise": {
+    "We love being scraped": true
+   },
+   "structure": {
+    "headings": true,
+    "tables": true
+   },
+   "qa": [
+    {
+     "q": "What is the UPC of the book?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "How many copies are available in stock?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "forum": {
+   "error": null,
+   "seconds": 0.03370200004428625,
+   "tokens": 9343,
+   "facts": {
+    "My YC app: Dropbox - Throw away your USB drive": true,
+    "mounting it locally with curlftpfs": true,
+    "EXACTLY what I was thinking ashu": true,
+    "The Coda guys asked this question nearly 20 years ago": true
+   },
+   "noise": {
+    "Consider applying for YC": true,
+    "Applications are open till": false
+   },
+   "structure": {},
+   "qa": [
+    {
+     "q": "Which tool can mount an FTP account locally on Linux?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Who asked this question nearly 20 years ago?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "rfc": {
+   "error": null,
+   "seconds": 0.26702208298956975,
+   "tokens": 146339,
+   "facts": {
+    "The Hypertext Transfer Protocol (HTTP) is a stateless application-level protocol": true,
+    "The 304 (Not Modified) status code indicates that a conditional GET or HEAD request has been received": true,
+    "was an April 1 RFC that lampooned the various ways HTTP was abused": true
+   },
+   "noise": {},
+   "structure": {
+    "headings": true,
+    "tables": true
+   },
+   "qa": [
+    {
+     "q": "Why can the 418 status code not be used?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What does the 304 Not Modified status code indicate?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 0.018879209004808217,
+   "tokens": 3144,
+   "facts": {
+    "https://astral.sh/uv/install.sh": true,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "noise": {
+    "Material for MkDocs": true,
+    "Back to top": true
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "How do I install uv with Homebrew?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "How do I uninstall uv and clean up stored data?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 0.05149291700217873,
+   "tokens": 11387,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": true,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "noise": {
+    "Subscribe to receive notifications": true,
+    "Under attack?": true,
+    "Domain name search": true,
+    "Privacy Week": true
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "How much does converting this blog post to markdown reduce token usage?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which Cloudflare plans can enable Markdown for Agents?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "postgres_docs": {
+   "error": null,
+   "seconds": 0.013087082945276052,
+   "tokens": 7816,
+   "facts": {
+    "provides the index methods B-tree, hash, GiST, SP-GiST, GIN, and BRIN": true,
+    "B-trees use a default fillfactor of 90": true,
+    "Only B-tree currently supports unique indexes": true
+   },
+   "noise": {
+    "Your account": true,
+    "PostgreSQL 19 Released!": true,
+    "If you see anything in the documentation that is not correct": true
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "What is the default fillfactor for B-tree indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which index method supports unique indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  }
+ },
+ "trafilatura": {
+  "wikipedia": {
+   "error": null,
+   "seconds": 0.03791600000113249,
+   "tokens": 18307,
+   "facts": {
+    "is an Internet bot that systematically browses the World Wide Web": true,
+    "also known as the robots.txt protocol that is a standard for administrators": true,
+    "The MercatorWeb crawler follows an adaptive politeness policy": true,
+    "is a distributed, modular crawler similar to Mercator but written in C++": true
+   },
+   "noise": {
+    "Create account": false,
+    "Cookie statement": false,
+    "Afrikaans": false,
+    "Legal & safety contacts": false
+   },
+   "structure": {
+    "headings": true,
+    "tables": false
+   },
+   "qa": [
+    {
+     "q": "What politeness policy does the Mercator web crawler follow?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What is the robots exclusion protocol?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 0.032507458003237844,
+   "tokens": 8704,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": true,
+    "Subclass of ValueError with the following additional attributes": true,
+    "The start index of doc where parsing failed": true,
+    "When the data being deserialized is not a valid JSON document": true
+   },
+   "noise": {
+    "Report a bug": false,
+    "The Python Software Foundation is a non-profit corporation": false,
+    "Please donate": false,
+    "Created using Sphinx": false
+   },
+   "structure": {
+    "headings": true,
+    "tables": false,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "What attributes does JSONDecodeError have?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What exception is raised when the data being deserialized is not valid JSON?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "github_readme": {
+   "error": null,
+   "seconds": 0.018309084000065923,
+   "tokens": 5080,
+   "facts": {
+    "MarkItDown is a lightweight Python utility for converting various files to Markdown": true,
+    "MarkItDown requires Python 3.10 through 3.14": true,
+    "MarkItDown also supports 3rd-party plugins": true,
+    "must not cause confusion or imply Microsoft sponsorship": true
+   },
+   "noise": {
+    "Repository hosting, code review, and collaboration": false,
+    "Secret scanning and leak prevention": false,
+    "CI/CD and automation": false,
+    "Footer navigation": false
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "Which Python versions does MarkItDown require?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "How do I list installed MarkItDown plugins?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "mdn": {
+   "error": null,
+   "seconds": 0.01457808300619945,
+   "tokens": 7318,
+   "facts": {
+    "arguments for the directives are integers and are therefore not enclosed in quote characters": true,
+    "tells a cache that the response is immutable while it's fresh": true,
+    "Cache-Control: max-age=604800, stale-while-revalidate=86400": true
+   },
+   "noise": {
+    "Skip to search": false,
+    "Community Participation Guidelines": false,
+    "Responsive images": false,
+    "Portions of this content are": false
+   },
+   "structure": {
+    "headings": true,
+    "tables": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "What does the immutable Cache-Control directive do?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Example of stale-while-revalidate Cache-Control header",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "essay": {
+   "error": null,
+   "seconds": 0.008347166993189603,
+   "tokens": 17145,
+   "facts": {
+    "If you collected lists of techniques for doing great work in a lot of different fields": true,
+    "The first step is to decide what to work on": true,
+    "A really good question is a partial discovery": true,
+    "It may be helpful always to walk or run the same route": true
+   },
+   "noise": {},
+   "structure": {},
+   "qa": [
+    {
+     "q": "What three qualities should the work you choose have?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Why walk or run the same route?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 0.0014370839926414192,
+   "tokens": 395,
+   "facts": {
+    "\u00a351.77": true,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": true,
+    "In stock (22 available)": true
+   },
+   "noise": {
+    "We love being scraped": false
+   },
+   "structure": {
+    "headings": true,
+    "tables": true
+   },
+   "qa": [
+    {
+     "q": "What is the UPC of the book?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "How many copies are available in stock?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "forum": {
+   "error": null,
+   "seconds": 0.02440887497505173,
+   "tokens": 7480,
+   "facts": {
+    "My YC app: Dropbox - Throw away your USB drive": true,
+    "mounting it locally with curlftpfs": true,
+    "EXACTLY what I was thinking ashu": true,
+    "The Coda guys asked this question nearly 20 years ago": true
+   },
+   "noise": {
+    "Consider applying for YC": true,
+    "Applications are open till": false
+   },
+   "structure": {},
+   "qa": [
+    {
+     "q": "Which tool can mount an FTP account locally on Linux?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Who asked this question nearly 20 years ago?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "rfc": {
+   "error": null,
+   "seconds": 0.12504279101267457,
+   "tokens": 2408,
+   "facts": {
+    "The Hypertext Transfer Protocol (HTTP) is a stateless application-level protocol": false,
+    "The 304 (Not Modified) status code indicates that a conditional GET or HEAD request has been received": false,
+    "was an April 1 RFC that lampooned the various ways HTTP was abused": false
+   },
+   "noise": {},
+   "structure": {
+    "headings": true,
+    "tables": false
+   },
+   "qa": [
+    {
+     "q": "Why can the 418 status code not be used?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    },
+    {
+     "q": "What does the 304 Not Modified status code indicate?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    }
+   ]
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 0.008118665951769799,
+   "tokens": 1277,
+   "facts": {
+    "https://astral.sh/uv/install.sh": false,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "noise": {
+    "Material for MkDocs": false,
+    "Back to top": false
+   },
+   "structure": {
+    "headings": true,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "How do I install uv with Homebrew?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    },
+    {
+     "q": "How do I uninstall uv and clean up stored data?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    }
+   ]
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 0.013737834000494331,
+   "tokens": 2645,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": true,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "noise": {
+    "Subscribe to receive notifications": false,
+    "Under attack?": false,
+    "Domain name search": false,
+    "Privacy Week": false
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "How much does converting this blog post to markdown reduce token usage?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which Cloudflare plans can enable Markdown for Agents?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "postgres_docs": {
+   "error": null,
+   "seconds": 0.01131504203658551,
+   "tokens": 6891,
+   "facts": {
+    "provides the index methods B-tree, hash, GiST, SP-GiST, GIN, and BRIN": true,
+    "B-trees use a default fillfactor of 90": true,
+    "Only B-tree currently supports unique indexes": true
+   },
+   "noise": {
+    "Your account": false,
+    "PostgreSQL 19 Released!": false,
+    "If you see anything in the documentation that is not correct": true
+   },
+   "structure": {
+    "headings": false,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "What is the default fillfactor for B-tree indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which index method supports unique indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  }
+ },
+ "crawl4ai": {
+  "wikipedia": {
+   "error": null,
+   "seconds": 0.20964495901716873,
+   "tokens": 18731,
+   "facts": {
+    "is an Internet bot that systematically browses the World Wide Web": true,
+    "also known as the robots.txt protocol that is a standard for administrators": true,
+    "The MercatorWeb crawler follows an adaptive politeness policy": true,
+    "is a distributed, modular crawler similar to Mercator but written in C++": true
+   },
+   "noise": {
+    "Create account": false,
+    "Cookie statement": false,
+    "Afrikaans": false,
+    "Legal & safety contacts": false
+   },
+   "structure": {
+    "headings": true,
+    "tables": true
+   },
+   "qa": [
+    {
+     "q": "What politeness policy does the Mercator web crawler follow?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What is the robots exclusion protocol?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 0.1939152079867199,
+   "tokens": 11647,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": true,
+    "Subclass of ValueError with the following additional attributes": true,
+    "The start index of doc where parsing failed": true,
+    "When the data being deserialized is not a valid JSON document": true
+   },
+   "noise": {
+    "Report a bug": false,
+    "The Python Software Foundation is a non-profit corporation": true,
+    "Please donate": true,
+    "Created using Sphinx": true
+   },
+   "structure": {
+    "headings": true,
+    "tables": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "What attributes does JSONDecodeError have?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What exception is raised when the data being deserialized is not valid JSON?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "github_readme": {
+   "error": null,
+   "seconds": 0.1717334589920938,
+   "tokens": 5718,
+   "facts": {
+    "MarkItDown is a lightweight Python utility for converting various files to Markdown": true,
+    "MarkItDown requires Python 3.10 through 3.14": true,
+    "MarkItDown also supports 3rd-party plugins": true,
+    "must not cause confusion or imply Microsoft sponsorship": true
+   },
+   "noise": {
+    "Repository hosting, code review, and collaboration": false,
+    "Secret scanning and leak prevention": false,
+    "CI/CD and automation": false,
+    "Footer navigation": false
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "Which Python versions does MarkItDown require?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "How do I list installed MarkItDown plugins?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "mdn": {
+   "error": null,
+   "seconds": 0.09015200001886114,
+   "tokens": 7412,
+   "facts": {
+    "arguments for the directives are integers and are therefore not enclosed in quote characters": true,
+    "tells a cache that the response is immutable while it's fresh": true,
+    "Cache-Control: max-age=604800, stale-while-revalidate=86400": true
+   },
+   "noise": {
+    "Skip to search": true,
+    "Community Participation Guidelines": false,
+    "Responsive images": false,
+    "Portions of this content are": false
+   },
+   "structure": {
+    "headings": true,
+    "tables": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "What does the immutable Cache-Control directive do?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Example of stale-while-revalidate Cache-Control header",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "essay": {
+   "error": null,
+   "seconds": 0.03769129200372845,
+   "tokens": 16620,
+   "facts": {
+    "If you collected lists of techniques for doing great work in a lot of different fields": true,
+    "The first step is to decide what to work on": true,
+    "A really good question is a partial discovery": true,
+    "It may be helpful always to walk or run the same route": true
+   },
+   "noise": {},
+   "structure": {},
+   "qa": [
+    {
+     "q": "What three qualities should the work you choose have?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Why walk or run the same route?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 0.011631165980361402,
+   "tokens": 381,
+   "facts": {
+    "\u00a351.77": true,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": true,
+    "In stock (22 available)": true
+   },
+   "noise": {
+    "We love being scraped": false
+   },
+   "structure": {
+    "headings": true,
+    "tables": true
+   },
+   "qa": [
+    {
+     "q": "What is the UPC of the book?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "How many copies are available in stock?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "forum": {
+   "error": null,
+   "seconds": 0.1673180409707129,
+   "tokens": 10200,
+   "facts": {
+    "My YC app: Dropbox - Throw away your USB drive": true,
+    "mounting it locally with curlftpfs": true,
+    "EXACTLY what I was thinking ashu": true,
+    "The Coda guys asked this question nearly 20 years ago": true
+   },
+   "noise": {
+    "Consider applying for YC": true,
+    "Applications are open till": true
+   },
+   "structure": {},
+   "qa": [
+    {
+     "q": "Which tool can mount an FTP account locally on Linux?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Who asked this question nearly 20 years ago?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "rfc": {
+   "error": null,
+   "seconds": 0.9389938749955036,
+   "tokens": 225763,
+   "facts": {
+    "The Hypertext Transfer Protocol (HTTP) is a stateless application-level protocol": true,
+    "The 304 (Not Modified) status code indicates that a conditional GET or HEAD request has been received": true,
+    "was an April 1 RFC that lampooned the various ways HTTP was abused": true
+   },
+   "noise": {},
+   "structure": {
+    "headings": true,
+    "tables": true
+   },
+   "qa": [
+    {
+     "q": "Why can the 418 status code not be used?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What does the 304 Not Modified status code indicate?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 0.054299249954055995,
+   "tokens": 2612,
+   "facts": {
+    "https://astral.sh/uv/install.sh": true,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "noise": {
+    "Material for MkDocs": false,
+    "Back to top": true
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "How do I install uv with Homebrew?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "How do I uninstall uv and clean up stored data?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 0.09948204201646149,
+   "tokens": 2619,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": true,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "noise": {
+    "Subscribe to receive notifications": true,
+    "Under attack?": false,
+    "Domain name search": false,
+    "Privacy Week": false
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "How much does converting this blog post to markdown reduce token usage?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which Cloudflare plans can enable Markdown for Agents?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "postgres_docs": {
+   "error": null,
+   "seconds": 0.052769583999179304,
+   "tokens": 8226,
+   "facts": {
+    "provides the index methods B-tree, hash, GiST, SP-GiST, GIN, and BRIN": true,
+    "B-trees use a default fillfactor of 90": true,
+    "Only B-tree currently supports unique indexes": true
+   },
+   "noise": {
+    "Your account": false,
+    "PostgreSQL 19 Released!": true,
+    "If you see anything in the documentation that is not correct": true
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "What is the default fillfactor for B-tree indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which index method supports unique indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  }
+ },
+ "readability-lxml": {
+  "wikipedia": {
+   "error": null,
+   "seconds": 0.11795116699067876,
+   "tokens": 19379,
+   "facts": {
+    "is an Internet bot that systematically browses the World Wide Web": true,
+    "also known as the robots.txt protocol that is a standard for administrators": true,
+    "The MercatorWeb crawler follows an adaptive politeness policy": true,
+    "is a distributed, modular crawler similar to Mercator but written in C++": true
+   },
+   "noise": {
+    "Create account": false,
+    "Cookie statement": false,
+    "Afrikaans": false,
+    "Legal & safety contacts": false
+   },
+   "structure": {
+    "headings": true,
+    "tables": false
+   },
+   "qa": [
+    {
+     "q": "What politeness policy does the Mercator web crawler follow?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What is the robots exclusion protocol?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 0.04273470799671486,
+   "tokens": 1365,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": false,
+    "Subclass of ValueError with the following additional attributes": false,
+    "The start index of doc where parsing failed": false,
+    "When the data being deserialized is not a valid JSON document": false
+   },
+   "noise": {
+    "Report a bug": false,
+    "The Python Software Foundation is a non-profit corporation": false,
+    "Please donate": false,
+    "Created using Sphinx": false
+   },
+   "structure": {
+    "headings": true,
+    "tables": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "What attributes does JSONDecodeError have?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    },
+    {
+     "q": "What exception is raised when the data being deserialized is not valid JSON?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    }
+   ]
+  },
+  "github_readme": {
+   "error": null,
+   "seconds": 0.07503670902224258,
+   "tokens": 5198,
+   "facts": {
+    "MarkItDown is a lightweight Python utility for converting various files to Markdown": true,
+    "MarkItDown requires Python 3.10 through 3.14": true,
+    "MarkItDown also supports 3rd-party plugins": true,
+    "must not cause confusion or imply Microsoft sponsorship": true
+   },
+   "noise": {
+    "Repository hosting, code review, and collaboration": false,
+    "Secret scanning and leak prevention": false,
+    "CI/CD and automation": false,
+    "Footer navigation": false
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "Which Python versions does MarkItDown require?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "How do I list installed MarkItDown plugins?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "mdn": {
+   "error": null,
+   "seconds": 0.05179991596378386,
+   "tokens": 6012,
+   "facts": {
+    "arguments for the directives are integers and are therefore not enclosed in quote characters": true,
+    "tells a cache that the response is immutable while it's fresh": true,
+    "Cache-Control: max-age=604800, stale-while-revalidate=86400": true
+   },
+   "noise": {
+    "Skip to search": false,
+    "Community Participation Guidelines": false,
+    "Responsive images": false,
+    "Portions of this content are": false
+   },
+   "structure": {
+    "headings": true,
+    "tables": false,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "What does the immutable Cache-Control directive do?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Example of stale-while-revalidate Cache-Control header",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "essay": {
+   "error": null,
+   "seconds": 0.048663125024177134,
+   "tokens": 17146,
+   "facts": {
+    "If you collected lists of techniques for doing great work in a lot of different fields": true,
+    "The first step is to decide what to work on": true,
+    "A really good question is a partial discovery": true,
+    "It may be helpful always to walk or run the same route": true
+   },
+   "noise": {},
+   "structure": {},
+   "qa": [
+    {
+     "q": "What three qualities should the work you choose have?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Why walk or run the same route?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 0.0031986249960027635,
+   "tokens": 365,
+   "facts": {
+    "\u00a351.77": true,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": true,
+    "In stock (22 available)": true
+   },
+   "noise": {
+    "We love being scraped": false
+   },
+   "structure": {
+    "headings": true,
+    "tables": true
+   },
+   "qa": [
+    {
+     "q": "What is the UPC of the book?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "How many copies are available in stock?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "forum": {
+   "error": null,
+   "seconds": 0.09710266697220504,
+   "tokens": 4263,
+   "facts": {
+    "My YC app: Dropbox - Throw away your USB drive": true,
+    "mounting it locally with curlftpfs": false,
+    "EXACTLY what I was thinking ashu": false,
+    "The Coda guys asked this question nearly 20 years ago": false
+   },
+   "noise": {
+    "Consider applying for YC": false,
+    "Applications are open till": false
+   },
+   "structure": {},
+   "qa": [
+    {
+     "q": "Which tool can mount an FTP account locally on Linux?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    },
+    {
+     "q": "Who asked this question nearly 20 years ago?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    }
+   ]
+  },
+  "rfc": {
+   "error": null,
+   "seconds": 0.3837742080213502,
+   "tokens": 874,
+   "facts": {
+    "The Hypertext Transfer Protocol (HTTP) is a stateless application-level protocol": false,
+    "The 304 (Not Modified) status code indicates that a conditional GET or HEAD request has been received": false,
+    "was an April 1 RFC that lampooned the various ways HTTP was abused": false
+   },
+   "noise": {},
+   "structure": {
+    "headings": true,
+    "tables": false
+   },
+   "qa": [
+    {
+     "q": "Why can the 418 status code not be used?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    },
+    {
+     "q": "What does the 304 Not Modified status code indicate?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    }
+   ]
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 0.022457250044681132,
+   "tokens": 1116,
+   "facts": {
+    "https://astral.sh/uv/install.sh": true,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "noise": {
+    "Material for MkDocs": false,
+    "Back to top": false
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "How do I install uv with Homebrew?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    },
+    {
+     "q": "How do I uninstall uv and clean up stored data?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 0.06542262498987839,
+   "tokens": 2368,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": true,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "noise": {
+    "Subscribe to receive notifications": false,
+    "Under attack?": false,
+    "Domain name search": false,
+    "Privacy Week": false
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "How much does converting this blog post to markdown reduce token usage?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which Cloudflare plans can enable Markdown for Agents?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "postgres_docs": {
+   "error": null,
+   "seconds": 0.023200541967526078,
+   "tokens": 7341,
+   "facts": {
+    "provides the index methods B-tree, hash, GiST, SP-GiST, GIN, and BRIN": true,
+    "B-trees use a default fillfactor of 90": true,
+    "Only B-tree currently supports unique indexes": true
+   },
+   "noise": {
+    "Your account": false,
+    "PostgreSQL 19 Released!": false,
+    "If you see anything in the documentation that is not correct": false
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "What is the default fillfactor for B-tree indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which index method supports unique indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  }
+ },
+ "newspaper4k": {
+  "wikipedia": {
+   "error": null,
+   "seconds": 0.19398924999404699,
+   "tokens": 4284,
+   "facts": {
+    "is an Internet bot that systematically browses the World Wide Web": false,
+    "also known as the robots.txt protocol that is a standard for administrators": true,
+    "The MercatorWeb crawler follows an adaptive politeness policy": true,
+    "is a distributed, modular crawler similar to Mercator but written in C++": false
+   },
+   "noise": {
+    "Create account": false,
+    "Cookie statement": false,
+    "Afrikaans": false,
+    "Legal & safety contacts": false
+   },
+   "structure": {
+    "headings": false,
+    "tables": false
+   },
+   "qa": [
+    {
+     "q": "What politeness policy does the Mercator web crawler follow?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What is the robots exclusion protocol?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 0.14706979197217152,
+   "tokens": 1652,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": false,
+    "Subclass of ValueError with the following additional attributes": false,
+    "The start index of doc where parsing failed": false,
+    "When the data being deserialized is not a valid JSON document": false
+   },
+   "noise": {
+    "Report a bug": false,
+    "The Python Software Foundation is a non-profit corporation": false,
+    "Please donate": false,
+    "Created using Sphinx": false
+   },
+   "structure": {
+    "headings": false,
+    "tables": false,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "What attributes does JSONDecodeError have?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    },
+    {
+     "q": "What exception is raised when the data being deserialized is not valid JSON?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    }
+   ]
+  },
+  "github_readme": {
+   "error": null,
+   "seconds": 0.14875841699540615,
+   "tokens": 3387,
+   "facts": {
+    "MarkItDown is a lightweight Python utility for converting various files to Markdown": true,
+    "MarkItDown requires Python 3.10 through 3.14": true,
+    "MarkItDown also supports 3rd-party plugins": true,
+    "must not cause confusion or imply Microsoft sponsorship": false
+   },
+   "noise": {
+    "Repository hosting, code review, and collaboration": false,
+    "Secret scanning and leak prevention": false,
+    "CI/CD and automation": false,
+    "Footer navigation": false
+   },
+   "structure": {
+    "headings": true,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "Which Python versions does MarkItDown require?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "How do I list installed MarkItDown plugins?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "mdn": {
+   "error": null,
+   "seconds": 0.13297920901095495,
+   "tokens": 3227,
+   "facts": {
+    "arguments for the directives are integers and are therefore not enclosed in quote characters": false,
+    "tells a cache that the response is immutable while it's fresh": true,
+    "Cache-Control: max-age=604800, stale-while-revalidate=86400": true
+   },
+   "noise": {
+    "Skip to search": false,
+    "Community Participation Guidelines": false,
+    "Responsive images": false,
+    "Portions of this content are": false
+   },
+   "structure": {
+    "headings": false,
+    "tables": false,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "What does the immutable Cache-Control directive do?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Example of stale-while-revalidate Cache-Control header",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "essay": {
+   "error": null,
+   "seconds": 0.1650106250308454,
+   "tokens": 16744,
+   "facts": {
+    "If you collected lists of techniques for doing great work in a lot of different fields": true,
+    "The first step is to decide what to work on": true,
+    "A really good question is a partial discovery": true,
+    "It may be helpful always to walk or run the same route": true
+   },
+   "noise": {},
+   "structure": {},
+   "qa": [
+    {
+     "q": "What three qualities should the work you choose have?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Why walk or run the same route?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 0.005635958048515022,
+   "tokens": 298,
+   "facts": {
+    "\u00a351.77": true,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": true,
+    "In stock (22 available)": true
+   },
+   "noise": {
+    "We love being scraped": false
+   },
+   "structure": {
+    "headings": false,
+    "tables": false
+   },
+   "qa": [
+    {
+     "q": "What is the UPC of the book?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": false
+    },
+    {
+     "q": "How many copies are available in stock?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "forum": {
+   "error": null,
+   "seconds": 0.2592985420487821,
+   "tokens": 2778,
+   "facts": {
+    "My YC app: Dropbox - Throw away your USB drive": true,
+    "mounting it locally with curlftpfs": true,
+    "EXACTLY what I was thinking ashu": false,
+    "The Coda guys asked this question nearly 20 years ago": false
+   },
+   "noise": {
+    "Consider applying for YC": false,
+    "Applications are open till": false
+   },
+   "structure": {},
+   "qa": [
+    {
+     "q": "Which tool can mount an FTP account locally on Linux?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Who asked this question nearly 20 years ago?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    }
+   ]
+  },
+  "rfc": {
+   "error": null,
+   "seconds": 0.9093682920210995,
+   "tokens": 24558,
+   "facts": {
+    "The Hypertext Transfer Protocol (HTTP) is a stateless application-level protocol": false,
+    "The 304 (Not Modified) status code indicates that a conditional GET or HEAD request has been received": false,
+    "was an April 1 RFC that lampooned the various ways HTTP was abused": false
+   },
+   "noise": {},
+   "structure": {
+    "headings": false,
+    "tables": false
+   },
+   "qa": [
+    {
+     "q": "Why can the 418 status code not be used?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    },
+    {
+     "q": "What does the 304 Not Modified status code indicate?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    }
+   ]
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 0.11115545895881951,
+   "tokens": 591,
+   "facts": {
+    "https://astral.sh/uv/install.sh": false,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "noise": {
+    "Material for MkDocs": false,
+    "Back to top": false
+   },
+   "structure": {
+    "headings": false,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "How do I install uv with Homebrew?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    },
+    {
+     "q": "How do I uninstall uv and clean up stored data?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 0.2957850830280222,
+   "tokens": 1575,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": true,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "noise": {
+    "Subscribe to receive notifications": false,
+    "Under attack?": false,
+    "Domain name search": false,
+    "Privacy Week": false
+   },
+   "structure": {
+    "headings": false,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "How much does converting this blog post to markdown reduce token usage?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which Cloudflare plans can enable Markdown for Agents?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "postgres_docs": {
+   "error": null,
+   "seconds": 0.31850312498863786,
+   "tokens": 5606,
+   "facts": {
+    "provides the index methods B-tree, hash, GiST, SP-GiST, GIN, and BRIN": true,
+    "B-trees use a default fillfactor of 90": true,
+    "Only B-tree currently supports unique indexes": true
+   },
+   "noise": {
+    "Your account": false,
+    "PostgreSQL 19 Released!": false,
+    "If you see anything in the documentation that is not correct": false
+   },
+   "structure": {
+    "headings": false,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "What is the default fillfactor for B-tree indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which index method supports unique indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  }
+ },
+ "html2text": {
+  "wikipedia": {
+   "error": null,
+   "seconds": 0.021756166010163724,
+   "tokens": 24746,
+   "facts": {
+    "is an Internet bot that systematically browses the World Wide Web": true,
+    "also known as the robots.txt protocol that is a standard for administrators": true,
+    "The MercatorWeb crawler follows an adaptive politeness policy": true,
+    "is a distributed, modular crawler similar to Mercator but written in C++": true
+   },
+   "noise": {
+    "Create account": true,
+    "Cookie statement": true,
+    "Afrikaans": true,
+    "Legal & safety contacts": true
+   },
+   "structure": {
+    "headings": true,
+    "tables": true
+   },
+   "qa": [
+    {
+     "q": "What politeness policy does the Mercator web crawler follow?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What is the robots exclusion protocol?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 0.012426791014149785,
+   "tokens": 9632,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": true,
+    "Subclass of ValueError with the following additional attributes": true,
+    "The start index of doc where parsing failed": true,
+    "When the data being deserialized is not a valid JSON document": true
+   },
+   "noise": {
+    "Report a bug": true,
+    "The Python Software Foundation is a non-profit corporation": true,
+    "Please donate": true,
+    "Created using Sphinx": true
+   },
+   "structure": {
+    "headings": true,
+    "tables": true,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "What attributes does JSONDecodeError have?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What exception is raised when the data being deserialized is not valid JSON?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "github_readme": {
+   "error": null,
+   "seconds": 0.013632832968141884,
+   "tokens": 8611,
+   "facts": {
+    "MarkItDown is a lightweight Python utility for converting various files to Markdown": true,
+    "MarkItDown requires Python 3.10 through 3.14": true,
+    "MarkItDown also supports 3rd-party plugins": true,
+    "must not cause confusion or imply Microsoft sponsorship": true
+   },
+   "noise": {
+    "Repository hosting, code review, and collaboration": true,
+    "Secret scanning and leak prevention": true,
+    "CI/CD and automation": true,
+    "Footer navigation": true
+   },
+   "structure": {
+    "headings": true,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "Which Python versions does MarkItDown require?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "How do I list installed MarkItDown plugins?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "mdn": {
+   "error": null,
+   "seconds": 0.01672762498492375,
+   "tokens": 21421,
+   "facts": {
+    "arguments for the directives are integers and are therefore not enclosed in quote characters": true,
+    "tells a cache that the response is immutable while it's fresh": true,
+    "Cache-Control: max-age=604800, stale-while-revalidate=86400": true
+   },
+   "noise": {
+    "Skip to search": true,
+    "Community Participation Guidelines": true,
+    "Responsive images": true,
+    "Portions of this content are": true
+   },
+   "structure": {
+    "headings": true,
+    "tables": true,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "What does the immutable Cache-Control directive do?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Example of stale-while-revalidate Cache-Control header",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "essay": {
+   "error": null,
+   "seconds": 0.004290832963306457,
+   "tokens": 17170,
+   "facts": {
+    "If you collected lists of techniques for doing great work in a lot of different fields": true,
+    "The first step is to decide what to work on": true,
+    "A really good question is a partial discovery": true,
+    "It may be helpful always to walk or run the same route": true
+   },
+   "noise": {},
+   "structure": {},
+   "qa": [
+    {
+     "q": "What three qualities should the work you choose have?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Why walk or run the same route?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 0.0007365000201389194,
+   "tokens": 476,
+   "facts": {
+    "\u00a351.77": true,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": true,
+    "In stock (22 available)": true
+   },
+   "noise": {
+    "We love being scraped": true
+   },
+   "structure": {
+    "headings": true,
+    "tables": true
+   },
+   "qa": [
+    {
+     "q": "What is the UPC of the book?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "How many copies are available in stock?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "forum": {
+   "error": null,
+   "seconds": 0.01071870798477903,
+   "tokens": 12034,
+   "facts": {
+    "My YC app: Dropbox - Throw away your USB drive": true,
+    "mounting it locally with curlftpfs": true,
+    "EXACTLY what I was thinking ashu": true,
+    "The Coda guys asked this question nearly 20 years ago": true
+   },
+   "noise": {
+    "Consider applying for YC": true,
+    "Applications are open till": true
+   },
+   "structure": {},
+   "qa": [
+    {
+     "q": "Which tool can mount an FTP account locally on Linux?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Who asked this question nearly 20 years ago?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "rfc": {
+   "error": null,
+   "seconds": 0.09433391597121954,
+   "tokens": 119507,
+   "facts": {
+    "The Hypertext Transfer Protocol (HTTP) is a stateless application-level protocol": true,
+    "The 304 (Not Modified) status code indicates that a conditional GET or HEAD request has been received": true,
+    "was an April 1 RFC that lampooned the various ways HTTP was abused": true
+   },
+   "noise": {},
+   "structure": {
+    "headings": true,
+    "tables": true
+   },
+   "qa": [
+    {
+     "q": "Why can the 418 status code not be used?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What does the 304 Not Modified status code indicate?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 0.008901583962142467,
+   "tokens": 3721,
+   "facts": {
+    "https://astral.sh/uv/install.sh": true,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "noise": {
+    "Material for MkDocs": true,
+    "Back to top": true
+   },
+   "structure": {
+    "headings": true,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "How do I install uv with Homebrew?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "How do I uninstall uv and clean up stored data?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 0.020812666974961758,
+   "tokens": 19293,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": true,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "noise": {
+    "Subscribe to receive notifications": true,
+    "Under attack?": true,
+    "Domain name search": true,
+    "Privacy Week": true
+   },
+   "structure": {
+    "headings": true,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "How much does converting this blog post to markdown reduce token usage?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which Cloudflare plans can enable Markdown for Agents?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "postgres_docs": {
+   "error": null,
+   "seconds": 0.004737583978567272,
+   "tokens": 8513,
+   "facts": {
+    "provides the index methods B-tree, hash, GiST, SP-GiST, GIN, and BRIN": true,
+    "B-trees use a default fillfactor of 90": true,
+    "Only B-tree currently supports unique indexes": true
+   },
+   "noise": {
+    "Your account": true,
+    "PostgreSQL 19 Released!": true,
+    "If you see anything in the documentation that is not correct": true
+   },
+   "structure": {
+    "headings": true,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "What is the default fillfactor for B-tree indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which index method supports unique indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  }
+ },
+ "goose3": {
+  "wikipedia": {
+   "error": null,
+   "seconds": 0.12877512502018362,
+   "tokens": 1106,
+   "facts": {
+    "is an Internet bot that systematically browses the World Wide Web": false,
+    "also known as the robots.txt protocol that is a standard for administrators": false,
+    "The MercatorWeb crawler follows an adaptive politeness policy": false,
+    "is a distributed, modular crawler similar to Mercator but written in C++": false
+   },
+   "noise": {
+    "Create account": false,
+    "Cookie statement": false,
+    "Afrikaans": false,
+    "Legal & safety contacts": false
+   },
+   "structure": {
+    "headings": false,
+    "tables": false
+   },
+   "qa": [
+    {
+     "q": "What politeness policy does the Mercator web crawler follow?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    },
+    {
+     "q": "What is the robots exclusion protocol?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    }
+   ]
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 0.142623666964937,
+   "tokens": 4070,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": true,
+    "Subclass of ValueError with the following additional attributes": false,
+    "The start index of doc where parsing failed": false,
+    "When the data being deserialized is not a valid JSON document": true
+   },
+   "noise": {
+    "Report a bug": false,
+    "The Python Software Foundation is a non-profit corporation": false,
+    "Please donate": false,
+    "Created using Sphinx": false
+   },
+   "structure": {
+    "headings": false,
+    "tables": false,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "What attributes does JSONDecodeError have?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    },
+    {
+     "q": "What exception is raised when the data being deserialized is not valid JSON?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "github_readme": {
+   "error": null,
+   "seconds": 0.07243408396607265,
+   "tokens": 2627,
+   "facts": {
+    "MarkItDown is a lightweight Python utility for converting various files to Markdown": true,
+    "MarkItDown requires Python 3.10 through 3.14": true,
+    "MarkItDown also supports 3rd-party plugins": true,
+    "must not cause confusion or imply Microsoft sponsorship": true
+   },
+   "noise": {
+    "Repository hosting, code review, and collaboration": false,
+    "Secret scanning and leak prevention": false,
+    "CI/CD and automation": false,
+    "Footer navigation": false
+   },
+   "structure": {
+    "headings": false,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "Which Python versions does MarkItDown require?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "How do I list installed MarkItDown plugins?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    }
+   ]
+  },
+  "mdn": {
+   "error": null,
+   "seconds": 0.0798197080148384,
+   "tokens": 3292,
+   "facts": {
+    "arguments for the directives are integers and are therefore not enclosed in quote characters": false,
+    "tells a cache that the response is immutable while it's fresh": true,
+    "Cache-Control: max-age=604800, stale-while-revalidate=86400": false
+   },
+   "noise": {
+    "Skip to search": false,
+    "Community Participation Guidelines": false,
+    "Responsive images": false,
+    "Portions of this content are": false
+   },
+   "structure": {
+    "headings": false,
+    "tables": false,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "What does the immutable Cache-Control directive do?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Example of stale-while-revalidate Cache-Control header",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    }
+   ]
+  },
+  "essay": {
+   "error": null,
+   "seconds": 0.07384816696867347,
+   "tokens": 16898,
+   "facts": {
+    "If you collected lists of techniques for doing great work in a lot of different fields": true,
+    "The first step is to decide what to work on": true,
+    "A really good question is a partial discovery": true,
+    "It may be helpful always to walk or run the same route": true
+   },
+   "noise": {},
+   "structure": {},
+   "qa": [
+    {
+     "q": "What three qualities should the work you choose have?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Why walk or run the same route?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 0.003334250010084361,
+   "tokens": 266,
+   "facts": {
+    "\u00a351.77": false,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": false,
+    "In stock (22 available)": false
+   },
+   "noise": {
+    "We love being scraped": false
+   },
+   "structure": {
+    "headings": false,
+    "tables": false
+   },
+   "qa": [
+    {
+     "q": "What is the UPC of the book?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    },
+    {
+     "q": "How many copies are available in stock?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    }
+   ]
+  },
+  "forum": {
+   "error": null,
+   "seconds": 0.031513124995399266,
+   "tokens": 15,
+   "facts": {
+    "My YC app: Dropbox - Throw away your USB drive": true,
+    "mounting it locally with curlftpfs": false,
+    "EXACTLY what I was thinking ashu": false,
+    "The Coda guys asked this question nearly 20 years ago": false
+   },
+   "noise": {
+    "Consider applying for YC": false,
+    "Applications are open till": false
+   },
+   "structure": {},
+   "qa": [
+    {
+     "q": "Which tool can mount an FTP account locally on Linux?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    },
+    {
+     "q": "Who asked this question nearly 20 years ago?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    }
+   ]
+  },
+  "rfc": {
+   "error": null,
+   "seconds": 0.680458374961745,
+   "tokens": 6,
+   "facts": {
+    "The Hypertext Transfer Protocol (HTTP) is a stateless application-level protocol": false,
+    "The 304 (Not Modified) status code indicates that a conditional GET or HEAD request has been received": false,
+    "was an April 1 RFC that lampooned the various ways HTTP was abused": false
+   },
+   "noise": {},
+   "structure": {
+    "headings": false,
+    "tables": false
+   },
+   "qa": [
+    {
+     "q": "Why can the 418 status code not be used?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    },
+    {
+     "q": "What does the 304 Not Modified status code indicate?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    }
+   ]
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 0.03772941598435864,
+   "tokens": 580,
+   "facts": {
+    "https://astral.sh/uv/install.sh": false,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "noise": {
+    "Material for MkDocs": false,
+    "Back to top": false
+   },
+   "structure": {
+    "headings": false,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "How do I install uv with Homebrew?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    },
+    {
+     "q": "How do I uninstall uv and clean up stored data?",
+     "anywhere": false,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    }
+   ]
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 0.21540799998911098,
+   "tokens": 1574,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": false,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "noise": {
+    "Subscribe to receive notifications": false,
+    "Under attack?": false,
+    "Domain name search": false,
+    "Privacy Week": false
+   },
+   "structure": {
+    "headings": false,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "How much does converting this blog post to markdown reduce token usage?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which Cloudflare plans can enable Markdown for Agents?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "postgres_docs": {
+   "error": null,
+   "seconds": 0.035266874998342246,
+   "tokens": 5306,
+   "facts": {
+    "provides the index methods B-tree, hash, GiST, SP-GiST, GIN, and BRIN": true,
+    "B-trees use a default fillfactor of 90": true,
+    "Only B-tree currently supports unique indexes": true
+   },
+   "noise": {
+    "Your account": false,
+    "PostgreSQL 19 Released!": false,
+    "If you see anything in the documentation that is not correct": false
+   },
+   "structure": {
+    "headings": false,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "What is the default fillfactor for B-tree indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which index method supports unique indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  }
+ },
+ "inscriptis": {
+  "wikipedia": {
+   "error": null,
+   "seconds": 0.009758625004906207,
+   "tokens": 14903,
+   "facts": {
+    "is an Internet bot that systematically browses the World Wide Web": true,
+    "also known as the robots.txt protocol that is a standard for administrators": true,
+    "The MercatorWeb crawler follows an adaptive politeness policy": true,
+    "is a distributed, modular crawler similar to Mercator but written in C++": true
+   },
+   "noise": {
+    "Create account": true,
+    "Cookie statement": true,
+    "Afrikaans": true,
+    "Legal & safety contacts": true
+   },
+   "structure": {
+    "headings": false,
+    "tables": false
+   },
+   "qa": [
+    {
+     "q": "What politeness policy does the Mercator web crawler follow?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What is the robots exclusion protocol?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 0.006435125018469989,
+   "tokens": 8162,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": true,
+    "Subclass of ValueError with the following additional attributes": true,
+    "The start index of doc where parsing failed": true,
+    "When the data being deserialized is not a valid JSON document": true
+   },
+   "noise": {
+    "Report a bug": true,
+    "The Python Software Foundation is a non-profit corporation": true,
+    "Please donate": true,
+    "Created using Sphinx": true
+   },
+   "structure": {
+    "headings": false,
+    "tables": false,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "What attributes does JSONDecodeError have?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What exception is raised when the data being deserialized is not valid JSON?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "github_readme": {
+   "error": null,
+   "seconds": 0.007191457960288972,
+   "tokens": 10316,
+   "facts": {
+    "MarkItDown is a lightweight Python utility for converting various files to Markdown": true,
+    "MarkItDown requires Python 3.10 through 3.14": true,
+    "MarkItDown also supports 3rd-party plugins": true,
+    "must not cause confusion or imply Microsoft sponsorship": true
+   },
+   "noise": {
+    "Repository hosting, code review, and collaboration": true,
+    "Secret scanning and leak prevention": true,
+    "CI/CD and automation": true,
+    "Footer navigation": true
+   },
+   "structure": {
+    "headings": false,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "Which Python versions does MarkItDown require?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": false
+    },
+    {
+     "q": "How do I list installed MarkItDown plugins?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "mdn": {
+   "error": null,
+   "seconds": 0.007508665963541716,
+   "tokens": 10034,
+   "facts": {
+    "arguments for the directives are integers and are therefore not enclosed in quote characters": true,
+    "tells a cache that the response is immutable while it's fresh": true,
+    "Cache-Control: max-age=604800, stale-while-revalidate=86400": true
+   },
+   "noise": {
+    "Skip to search": true,
+    "Community Participation Guidelines": true,
+    "Responsive images": true,
+    "Portions of this content are": true
+   },
+   "structure": {
+    "headings": false,
+    "tables": false,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "What does the immutable Cache-Control directive do?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Example of stale-while-revalidate Cache-Control header",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "essay": {
+   "error": null,
+   "seconds": 0.0036736250040121377,
+   "tokens": 97083,
+   "facts": {
+    "If you collected lists of techniques for doing great work in a lot of different fields": true,
+    "The first step is to decide what to work on": true,
+    "A really good question is a partial discovery": true,
+    "It may be helpful always to walk or run the same route": true
+   },
+   "noise": {},
+   "structure": {},
+   "qa": [
+    {
+     "q": "What three qualities should the work you choose have?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Why walk or run the same route?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 0.0003582499921321869,
+   "tokens": 452,
+   "facts": {
+    "\u00a351.77": true,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": true,
+    "In stock (22 available)": true
+   },
+   "noise": {
+    "We love being scraped": true
+   },
+   "structure": {
+    "headings": false,
+    "tables": false
+   },
+   "qa": [
+    {
+     "q": "What is the UPC of the book?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "How many copies are available in stock?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "forum": {
+   "error": null,
+   "seconds": 0.007769709045533091,
+   "tokens": 120615,
+   "facts": {
+    "My YC app: Dropbox - Throw away your USB drive": true,
+    "mounting it locally with curlftpfs": true,
+    "EXACTLY what I was thinking ashu": true,
+    "The Coda guys asked this question nearly 20 years ago": true
+   },
+   "noise": {
+    "Consider applying for YC": true,
+    "Applications are open till": true
+   },
+   "structure": {},
+   "qa": [
+    {
+     "q": "Which tool can mount an FTP account locally on Linux?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Who asked this question nearly 20 years ago?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "rfc": {
+   "error": null,
+   "seconds": 0.05045066704042256,
+   "tokens": 121478,
+   "facts": {
+    "The Hypertext Transfer Protocol (HTTP) is a stateless application-level protocol": true,
+    "The 304 (Not Modified) status code indicates that a conditional GET or HEAD request has been received": true,
+    "was an April 1 RFC that lampooned the various ways HTTP was abused": true
+   },
+   "noise": {},
+   "structure": {
+    "headings": false,
+    "tables": false
+   },
+   "qa": [
+    {
+     "q": "Why can the 418 status code not be used?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What does the 304 Not Modified status code indicate?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 0.003267833963036537,
+   "tokens": 2657,
+   "facts": {
+    "https://astral.sh/uv/install.sh": true,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "noise": {
+    "Material for MkDocs": true,
+    "Back to top": true
+   },
+   "structure": {
+    "headings": false,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "How do I install uv with Homebrew?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "How do I uninstall uv and clean up stored data?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 0.009212458040565252,
+   "tokens": 8764,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": true,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "noise": {
+    "Subscribe to receive notifications": true,
+    "Under attack?": true,
+    "Domain name search": true,
+    "Privacy Week": true
+   },
+   "structure": {
+    "headings": false,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "How much does converting this blog post to markdown reduce token usage?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which Cloudflare plans can enable Markdown for Agents?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "postgres_docs": {
+   "error": null,
+   "seconds": 0.0023462079698219895,
+   "tokens": 7162,
+   "facts": {
+    "provides the index methods B-tree, hash, GiST, SP-GiST, GIN, and BRIN": true,
+    "B-trees use a default fillfactor of 90": true,
+    "Only B-tree currently supports unique indexes": true
+   },
+   "noise": {
+    "Your account": true,
+    "PostgreSQL 19 Released!": true,
+    "If you see anything in the documentation that is not correct": true
+   },
+   "structure": {
+    "headings": false,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "What is the default fillfactor for B-tree indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which index method supports unique indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  }
+ },
+ "html-to-markdown": {
+  "wikipedia": {
+   "error": null,
+   "seconds": 0.008225624973420054,
+   "tokens": 23947,
+   "facts": {
+    "is an Internet bot that systematically browses the World Wide Web": true,
+    "also known as the robots.txt protocol that is a standard for administrators": true,
+    "The MercatorWeb crawler follows an adaptive politeness policy": true,
+    "is a distributed, modular crawler similar to Mercator but written in C++": true
+   },
+   "noise": {
+    "Create account": false,
+    "Cookie statement": true,
+    "Afrikaans": true,
+    "Legal & safety contacts": true
+   },
+   "structure": {
+    "headings": true,
+    "tables": true
+   },
+   "qa": [
+    {
+     "q": "What politeness policy does the Mercator web crawler follow?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What is the robots exclusion protocol?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 0.006076457968447357,
+   "tokens": 9627,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": true,
+    "Subclass of ValueError with the following additional attributes": true,
+    "The start index of doc where parsing failed": true,
+    "When the data being deserialized is not a valid JSON document": true
+   },
+   "noise": {
+    "Report a bug": true,
+    "The Python Software Foundation is a non-profit corporation": true,
+    "Please donate": true,
+    "Created using Sphinx": true
+   },
+   "structure": {
+    "headings": true,
+    "tables": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "What attributes does JSONDecodeError have?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What exception is raised when the data being deserialized is not valid JSON?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "github_readme": {
+   "error": null,
+   "seconds": 0.011960417032241821,
+   "tokens": 27895,
+   "facts": {
+    "MarkItDown is a lightweight Python utility for converting various files to Markdown": true,
+    "MarkItDown requires Python 3.10 through 3.14": true,
+    "MarkItDown also supports 3rd-party plugins": true,
+    "must not cause confusion or imply Microsoft sponsorship": true
+   },
+   "noise": {
+    "Repository hosting, code review, and collaboration": false,
+    "Secret scanning and leak prevention": false,
+    "CI/CD and automation": false,
+    "Footer navigation": false
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "Which Python versions does MarkItDown require?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "How do I list installed MarkItDown plugins?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "mdn": {
+   "error": null,
+   "seconds": 0.005547125008888543,
+   "tokens": 9926,
+   "facts": {
+    "arguments for the directives are integers and are therefore not enclosed in quote characters": true,
+    "tells a cache that the response is immutable while it's fresh": true,
+    "Cache-Control: max-age=604800, stale-while-revalidate=86400": true
+   },
+   "noise": {
+    "Skip to search": true,
+    "Community Participation Guidelines": true,
+    "Responsive images": false,
+    "Portions of this content are": true
+   },
+   "structure": {
+    "headings": true,
+    "tables": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "What does the immutable Cache-Control directive do?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Example of stale-while-revalidate Cache-Control header",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "essay": {
+   "error": null,
+   "seconds": 0.0016145840054377913,
+   "tokens": 16840,
+   "facts": {
+    "If you collected lists of techniques for doing great work in a lot of different fields": true,
+    "The first step is to decide what to work on": true,
+    "A really good question is a partial discovery": true,
+    "It may be helpful always to walk or run the same route": true
+   },
+   "noise": {},
+   "structure": {},
+   "qa": [
+    {
+     "q": "What three qualities should the work you choose have?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Why walk or run the same route?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 0.00017449998995289207,
+   "tokens": 772,
+   "facts": {
+    "\u00a351.77": true,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": true,
+    "In stock (22 available)": true
+   },
+   "noise": {
+    "We love being scraped": false
+   },
+   "structure": {
+    "headings": true,
+    "tables": true
+   },
+   "qa": [
+    {
+     "q": "What is the UPC of the book?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "How many copies are available in stock?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "forum": {
+   "error": null,
+   "seconds": 0.004790083970874548,
+   "tokens": 10677,
+   "facts": {
+    "My YC app: Dropbox - Throw away your USB drive": true,
+    "mounting it locally with curlftpfs": true,
+    "EXACTLY what I was thinking ashu": true,
+    "The Coda guys asked this question nearly 20 years ago": true
+   },
+   "noise": {
+    "Consider applying for YC": true,
+    "Applications are open till": true
+   },
+   "structure": {},
+   "qa": [
+    {
+     "q": "Which tool can mount an FTP account locally on Linux?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Who asked this question nearly 20 years ago?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "rfc": {
+   "error": null,
+   "seconds": 0.025833541003521532,
+   "tokens": 141440,
+   "facts": {
+    "The Hypertext Transfer Protocol (HTTP) is a stateless application-level protocol": true,
+    "The 304 (Not Modified) status code indicates that a conditional GET or HEAD request has been received": true,
+    "was an April 1 RFC that lampooned the various ways HTTP was abused": true
+   },
+   "noise": {},
+   "structure": {
+    "headings": true,
+    "tables": true
+   },
+   "qa": [
+    {
+     "q": "Why can the 418 status code not be used?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What does the 304 Not Modified status code indicate?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 0.0018122909823432565,
+   "tokens": 3136,
+   "facts": {
+    "https://astral.sh/uv/install.sh": true,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "noise": {
+    "Material for MkDocs": true,
+    "Back to top": false
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "How do I install uv with Homebrew?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "How do I uninstall uv and clean up stored data?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 0.009497417020611465,
+   "tokens": 18066,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": true,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "noise": {
+    "Subscribe to receive notifications": true,
+    "Under attack?": true,
+    "Domain name search": true,
+    "Privacy Week": false
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "How much does converting this blog post to markdown reduce token usage?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which Cloudflare plans can enable Markdown for Agents?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "postgres_docs": {
+   "error": null,
+   "seconds": 0.0012472090311348438,
+   "tokens": 7901,
+   "facts": {
+    "provides the index methods B-tree, hash, GiST, SP-GiST, GIN, and BRIN": true,
+    "B-trees use a default fillfactor of 90": true,
+    "Only B-tree currently supports unique indexes": true
+   },
+   "noise": {
+    "Your account": false,
+    "PostgreSQL 19 Released!": true,
+    "If you see anything in the documentation that is not correct": true
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "What is the default fillfactor for B-tree indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which index method supports unique indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  }
+ },
+ "jina-reader": {
+  "wikipedia": {
+   "error": null,
+   "seconds": 0.508018207969144,
+   "tokens": 26900,
+   "facts": {
+    "is an Internet bot that systematically browses the World Wide Web": true,
+    "also known as the robots.txt protocol that is a standard for administrators": true,
+    "The MercatorWeb crawler follows an adaptive politeness policy": true,
+    "is a distributed, modular crawler similar to Mercator but written in C++": true
+   },
+   "noise": {
+    "Create account": true,
+    "Cookie statement": true,
+    "Afrikaans": true,
+    "Legal & safety contacts": true
+   },
+   "structure": {
+    "headings": true,
+    "tables": true
+   },
+   "qa": [
+    {
+     "q": "What politeness policy does the Mercator web crawler follow?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What is the robots exclusion protocol?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 3.0240600000252016,
+   "tokens": 11108,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": true,
+    "Subclass of ValueError with the following additional attributes": true,
+    "The start index of doc where parsing failed": true,
+    "When the data being deserialized is not a valid JSON document": true
+   },
+   "noise": {
+    "Report a bug": true,
+    "The Python Software Foundation is a non-profit corporation": true,
+    "Please donate": true,
+    "Created using Sphinx": true
+   },
+   "structure": {
+    "headings": true,
+    "tables": true,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "What attributes does JSONDecodeError have?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What exception is raised when the data being deserialized is not valid JSON?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "github_readme": {
+   "error": null,
+   "seconds": 3.2837036660057493,
+   "tokens": 9329,
+   "facts": {
+    "MarkItDown is a lightweight Python utility for converting various files to Markdown": true,
+    "MarkItDown requires Python 3.10 through 3.14": true,
+    "MarkItDown also supports 3rd-party plugins": true,
+    "must not cause confusion or imply Microsoft sponsorship": true
+   },
+   "noise": {
+    "Repository hosting, code review, and collaboration": true,
+    "Secret scanning and leak prevention": true,
+    "CI/CD and automation": true,
+    "Footer navigation": true
+   },
+   "structure": {
+    "headings": true,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "Which Python versions does MarkItDown require?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "How do I list installed MarkItDown plugins?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "mdn": {
+   "error": null,
+   "seconds": 3.19045129197184,
+   "tokens": 22777,
+   "facts": {
+    "arguments for the directives are integers and are therefore not enclosed in quote characters": true,
+    "tells a cache that the response is immutable while it's fresh": true,
+    "Cache-Control: max-age=604800, stale-while-revalidate=86400": true
+   },
+   "noise": {
+    "Skip to search": true,
+    "Community Participation Guidelines": true,
+    "Responsive images": true,
+    "Portions of this content are": true
+   },
+   "structure": {
+    "headings": true,
+    "tables": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "What does the immutable Cache-Control directive do?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Example of stale-while-revalidate Cache-Control header",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "essay": {
+   "error": null,
+   "seconds": 4.057262417045422,
+   "tokens": 17426,
+   "facts": {
+    "If you collected lists of techniques for doing great work in a lot of different fields": true,
+    "The first step is to decide what to work on": true,
+    "A really good question is a partial discovery": true,
+    "It may be helpful always to walk or run the same route": true
+   },
+   "noise": {},
+   "structure": {},
+   "qa": [
+    {
+     "q": "What three qualities should the work you choose have?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Why walk or run the same route?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 2.065719749953132,
+   "tokens": 519,
+   "facts": {
+    "\u00a351.77": true,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": true,
+    "In stock (22 available)": true
+   },
+   "noise": {
+    "We love being scraped": true
+   },
+   "structure": {
+    "headings": true,
+    "tables": true
+   },
+   "qa": [
+    {
+     "q": "What is the UPC of the book?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "How many copies are available in stock?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "forum": {
+   "error": null,
+   "seconds": 3.339950958965346,
+   "tokens": 13872,
+   "facts": {
+    "My YC app: Dropbox - Throw away your USB drive": true,
+    "mounting it locally with curlftpfs": true,
+    "EXACTLY what I was thinking ashu": true,
+    "The Coda guys asked this question nearly 20 years ago": true
+   },
+   "noise": {
+    "Consider applying for YC": true,
+    "Applications are open till": true
+   },
+   "structure": {},
+   "qa": [
+    {
+     "q": "Which tool can mount an FTP account locally on Linux?",
+     "anywhere": true,
+     "first_1k_tokens": true,
+     "native_query": true,
+     "shared_bm25": true
+    },
+    {
+     "q": "Who asked this question nearly 20 years ago?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "rfc": {
+   "error": null,
+   "seconds": 4.823644290969241,
+   "tokens": 201048,
+   "facts": {
+    "The Hypertext Transfer Protocol (HTTP) is a stateless application-level protocol": true,
+    "The 304 (Not Modified) status code indicates that a conditional GET or HEAD request has been received": true,
+    "was an April 1 RFC that lampooned the various ways HTTP was abused": true
+   },
+   "noise": {},
+   "structure": {
+    "headings": true,
+    "tables": true
+   },
+   "qa": [
+    {
+     "q": "Why can the 418 status code not be used?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "What does the 304 Not Modified status code indicate?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 1.3074248330085538,
+   "tokens": 4498,
+   "facts": {
+    "https://astral.sh/uv/install.sh": true,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "noise": {
+    "Material for MkDocs": true,
+    "Back to top": true
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "How do I install uv with Homebrew?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "How do I uninstall uv and clean up stored data?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 3.3937221249798313,
+   "tokens": 18397,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": true,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "noise": {
+    "Subscribe to receive notifications": true,
+    "Under attack?": true,
+    "Domain name search": true,
+    "Privacy Week": true
+   },
+   "structure": {
+    "headings": true,
+    "code": true
+   },
+   "qa": [
+    {
+     "q": "How much does converting this blog post to markdown reduce token usage?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which Cloudflare plans can enable Markdown for Agents?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  },
+  "postgres_docs": {
+   "error": null,
+   "seconds": 3.2078672079951502,
+   "tokens": 8755,
+   "facts": {
+    "provides the index methods B-tree, hash, GiST, SP-GiST, GIN, and BRIN": true,
+    "B-trees use a default fillfactor of 90": true,
+    "Only B-tree currently supports unique indexes": true
+   },
+   "noise": {
+    "Your account": true,
+    "PostgreSQL 19 Released!": true,
+    "If you see anything in the documentation that is not correct": true
+   },
+   "structure": {
+    "headings": true,
+    "code": false
+   },
+   "qa": [
+    {
+     "q": "What is the default fillfactor for B-tree indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    },
+    {
+     "q": "Which index method supports unique indexes?",
+     "anywhere": true,
+     "first_1k_tokens": false,
+     "native_query": false,
+     "shared_bm25": true
+    }
+   ]
+  }
+ }
+}

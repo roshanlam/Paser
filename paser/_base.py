@@ -56,6 +56,8 @@ class Link:
     url: str
     text: str = ""
     internal: bool = False
+    context: str = ""  # nearby text (e.g. "by Jane Doe (about)"); used to rank links for focused crawling
+    rel: str = ""  # rel attribute, e.g. "next"
 
     def to_dict(self) -> Dict[str, Any]:
         return {"url": self.url, "text": self.text, "internal": self.internal}

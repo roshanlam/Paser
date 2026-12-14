@@ -197,6 +197,7 @@ def cmd_crawl(argv: List[str]) -> int:
             paser, max_pages=args.max_pages, max_depth=args.depth, same_domain=not args.any_domain,
             include=args.include, exclude=args.exclude, concurrency=args.concurrency,
             use_sitemap=args.sitemap, delay=args.delay, stay_under_path=args.under_path,
+            query=args.query,  # with -q, follow the links most likely to answer it first
         )
         return _emit_pages(crawler.crawl(*args.urls), args)
 

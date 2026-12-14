@@ -1,0 +1,341 @@
+{
+  "_about": "Written by reading each snapshot's visible text before any tool was run. facts: main-content phrases taken from the start, middle and end of the content. noise: page chrome (navigation, footers, banners) that should NOT be in the output. questions: what an agent might ask; answer = phrase that must appear in what the agent receives. structure: what the page really contains.",
+  "pages": {
+    "wikipedia": {
+      "facts": [
+        "is an Internet bot that systematically browses the World Wide Web",
+        "also known as the robots.txt protocol that is a standard for administrators",
+        "The MercatorWeb crawler follows an adaptive politeness policy",
+        "is a distributed, modular crawler similar to Mercator but written in C++"
+      ],
+      "noise": [
+        "Create account",
+        "Cookie statement",
+        "Afrikaans",
+        "Legal & safety contacts"
+      ],
+      "questions": [
+        {
+          "q": "What politeness policy does the Mercator web crawler follow?",
+          "a": "adaptive politeness policy"
+        },
+        {
+          "q": "What is the robots exclusion protocol?",
+          "a": "standard for administrators to indicate which parts of their Web servers"
+        }
+      ],
+      "structure": {
+        "headings": true,
+        "tables": true,
+        "code": false
+      }
+    },
+    "python_docs": {
+      "facts": [
+        "JSON (JavaScript Object Notation), specified by RFC 7159",
+        "Subclass of ValueError with the following additional attributes",
+        "The start index of doc where parsing failed",
+        "When the data being deserialized is not a valid JSON document"
+      ],
+      "noise": [
+        "Report a bug",
+        "The Python Software Foundation is a non-profit corporation",
+        "Please donate",
+        "Created using Sphinx"
+      ],
+      "questions": [
+        {
+          "q": "What attributes does JSONDecodeError have?",
+          "a": "where parsing failed"
+        },
+        {
+          "q": "What exception is raised when the data being deserialized is not valid JSON?",
+          "a": "When the data being deserialized is not a valid JSON document"
+        }
+      ],
+      "structure": {
+        "headings": true,
+        "tables": true,
+        "code": true
+      }
+    },
+    "github_readme": {
+      "facts": [
+        "MarkItDown is a lightweight Python utility for converting various files to Markdown",
+        "MarkItDown requires Python 3.10 through 3.14",
+        "MarkItDown also supports 3rd-party plugins",
+        "must not cause confusion or imply Microsoft sponsorship"
+      ],
+      "noise": [
+        "Repository hosting, code review, and collaboration",
+        "Secret scanning and leak prevention",
+        "CI/CD and automation",
+        "Footer navigation"
+      ],
+      "questions": [
+        {
+          "q": "Which Python versions does MarkItDown require?",
+          "a": "3.10 through 3.14"
+        },
+        {
+          "q": "How do I list installed MarkItDown plugins?",
+          "a": "--list-plugins"
+        }
+      ],
+      "structure": {
+        "headings": true,
+        "tables": false,
+        "code": true
+      }
+    },
+    "mdn": {
+      "facts": [
+        "arguments for the directives are integers and are therefore not enclosed in quote characters",
+        "tells a cache that the response is immutable while it's fresh",
+        "Cache-Control: max-age=604800, stale-while-revalidate=86400"
+      ],
+      "noise": [
+        "Skip to search",
+        "Community Participation Guidelines",
+        "Responsive images",
+        "Portions of this content are"
+      ],
+      "questions": [
+        {
+          "q": "What does the immutable Cache-Control directive do?",
+          "a": "avoids those kinds of unnecessary conditional requests"
+        },
+        {
+          "q": "Example of stale-while-revalidate Cache-Control header",
+          "a": "stale-while-revalidate=86400"
+        }
+      ],
+      "structure": {
+        "headings": true,
+        "tables": true,
+        "code": true
+      }
+    },
+    "essay": {
+      "facts": [
+        "If you collected lists of techniques for doing great work in a lot of different fields",
+        "The first step is to decide what to work on",
+        "A really good question is a partial discovery",
+        "It may be helpful always to walk or run the same route"
+      ],
+      "noise": [],
+      "questions": [
+        {
+          "q": "What three qualities should the work you choose have?",
+          "a": "natural aptitude for"
+        },
+        {
+          "q": "Why walk or run the same route?",
+          "a": "frees attention for thinking"
+        }
+      ],
+      "structure": {
+        "headings": false,
+        "tables": false,
+        "code": false
+      }
+    },
+    "ecommerce": {
+      "facts": [
+        "£51.77",
+        "This now-classic collection of poetry and drawings from Shel Silverstein",
+        "a897fe39b1053632",
+        "In stock (22 available)"
+      ],
+      "noise": [
+        "We love being scraped"
+      ],
+      "questions": [
+        {
+          "q": "What is the UPC of the book?",
+          "a": "a897fe39b1053632"
+        },
+        {
+          "q": "How many copies are available in stock?",
+          "a": "22 available"
+        }
+      ],
+      "structure": {
+        "headings": true,
+        "tables": true,
+        "code": false
+      }
+    },
+    "forum": {
+      "facts": [
+        "My YC app: Dropbox - Throw away your USB drive",
+        "mounting it locally with curlftpfs",
+        "EXACTLY what I was thinking ashu",
+        "The Coda guys asked this question nearly 20 years ago"
+      ],
+      "noise": [
+        "Consider applying for YC",
+        "Applications are open till"
+      ],
+      "questions": [
+        {
+          "q": "Which tool can mount an FTP account locally on Linux?",
+          "a": "curlftpfs"
+        },
+        {
+          "q": "Who asked this question nearly 20 years ago?",
+          "a": "The Coda guys"
+        }
+      ],
+      "structure": {
+        "headings": false,
+        "tables": false,
+        "code": false
+      }
+    },
+    "rfc": {
+      "facts": [
+        "The Hypertext Transfer Protocol (HTTP) is a stateless application-level protocol",
+        "The 304 (Not Modified) status code indicates that a conditional GET or HEAD request has been received",
+        "was an April 1 RFC that lampooned the various ways HTTP was abused"
+      ],
+      "noise": [],
+      "questions": [
+        {
+          "q": "Why can the 418 status code not be used?",
+          "a": "deployed as a joke"
+        },
+        {
+          "q": "What does the 304 Not Modified status code indicate?",
+          "a": "conditional GET or HEAD request has been received"
+        }
+      ],
+      "structure": {
+        "headings": true,
+        "tables": true,
+        "code": false
+      }
+    },
+    "install_docs": {
+      "facts": [
+        "https://astral.sh/uv/install.sh",
+        "uv is available in the core Homebrew packages",
+        "If you need to remove uv from your system, follow these steps"
+      ],
+      "noise": [
+        "Material for MkDocs",
+        "Back to top"
+      ],
+      "questions": [
+        {
+          "q": "How do I install uv with Homebrew?",
+          "a": "brew install uv"
+        },
+        {
+          "q": "How do I uninstall uv and clean up stored data?",
+          "a": "uv cache clean"
+        }
+      ],
+      "structure": {
+        "headings": true,
+        "tables": false,
+        "code": true
+      }
+    },
+    "news_blog": {
+      "facts": [
+        "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown",
+        "Content-Signal: ai-train=yes, search=yes, ai-input=yes",
+        "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans"
+      ],
+      "noise": [
+        "Subscribe to receive notifications",
+        "Under attack?",
+        "Domain name search",
+        "Privacy Week"
+      ],
+      "questions": [
+        {
+          "q": "How much does converting this blog post to markdown reduce token usage?",
+          "a": "80% reduction"
+        },
+        {
+          "q": "Which Cloudflare plans can enable Markdown for Agents?",
+          "a": "Pro, Business and Enterprise"
+        }
+      ],
+      "structure": {
+        "headings": true,
+        "tables": false,
+        "code": true
+      }
+    },
+    "postgres_docs": {
+      "facts": [
+        "provides the index methods B-tree, hash, GiST, SP-GiST, GIN, and BRIN",
+        "B-trees use a default fillfactor of 90",
+        "Only B-tree currently supports unique indexes"
+      ],
+      "noise": [
+        "Your account",
+        "PostgreSQL 19 Released!",
+        "If you see anything in the documentation that is not correct"
+      ],
+      "questions": [
+        {
+          "q": "What is the default fillfactor for B-tree indexes?",
+          "a": "default fillfactor of 90"
+        },
+        {
+          "q": "Which index method supports unique indexes?",
+          "a": "Only B-tree currently supports unique indexes"
+        }
+      ],
+      "structure": {
+        "headings": true,
+        "tables": false,
+        "code": true
+      }
+    },
+    "js_quotes": {
+      "_note": "Content is rendered by JavaScript; the raw HTML has no quotes. Scored in the live test only.",
+      "facts": [
+        "The world as we have created it is a process of our thinking",
+        "Albert Einstein"
+      ],
+      "noise": [],
+      "questions": [],
+      "structure": {
+        "headings": false,
+        "tables": false,
+        "code": false
+      },
+      "live_only": true
+    }
+  },
+  "crawl": {
+    "start": "https://quotes.toscrape.com/",
+    "max_pages": 30,
+    "max_depth": 3,
+    "questions": [
+      {
+        "q": "Where was Albert Einstein born?",
+        "a": "Ulm, Germany",
+        "target": "/author/Albert-Einstein",
+        "depth": 1
+      },
+      {
+        "q": "Where was Douglas Adams born?",
+        "a": "Cambridge, England",
+        "target": "/author/Douglas-Adams",
+        "depth": 2
+      },
+      {
+        "q": "Where was Jim Henson born?",
+        "a": "Greenville, Mississippi",
+        "target": "/author/Jim-Henson",
+        "depth": 3
+      }
+    ]
+  }
+}

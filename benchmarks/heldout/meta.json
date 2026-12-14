@@ -1,0 +1,46 @@
+{
+ "lobsters": {
+  "url": "https://lobste.rs/s/byrvks/language_for_nobody",
+  "status": 200
+ },
+ "discourse": {
+  "url": "https://discuss.python.org/t/secrets-vs-random/110441",
+  "status": 200
+ },
+ "fastapi_docs": {
+  "url": "https://fastapi.tiangolo.com/tutorial/first-steps/",
+  "status": 200
+ },
+ "github_issue": {
+  "url": "https://github.com/microsoft/markitdown/pull/1",
+  "status": 200
+ },
+ "tailwind_blog": {
+  "url": "https://tailwindcss.com/blog/tailwindcss-v4",
+  "status": 200
+ },
+ "gnu": {
+  "url": "https://www.gnu.org/philosophy/free-sw.en.html",
+  "status": 200
+ },
+ "books2": {
+  "url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html",
+  "status": 200
+ },
+ "hn2": {
+  "url": "https://news.ycombinator.com/item?id=3078128",
+  "status": 200
+ },
+ "react_docs": {
+  "url": "https://react.dev/learn/thinking-in-react",
+  "status": 200
+ },
+ "mdn2": {
+  "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map",
+  "status": 200
+ },
+ "danluu": {
+  "url": "https://danluu.com/cocktail-ideas/",
+  "status": 200
+ }
+}

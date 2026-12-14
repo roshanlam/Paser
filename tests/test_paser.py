@@ -214,3 +214,61 @@ def test_cli_crawl_writes_index(site, tmp_path, capsys):
 
     assert cli_main([site + "/docs/a.html", "-q", "authentication", "--no-frontmatter"]) == 0
     assert "Alpha explains authentication tokens." in capsys.readouterr().out
+
+
+# -- regressions found by the benchmark and the held-out pages ------------------------------
+
+def test_comment_threads_are_content(paser):
+    html = b"""<html><body><div class="nav"><a href="/">Home</a> <a href="/new">new</a></div>
+    <div class="comments"><div class="comment"><span class="author">alice</span>
+      <div class="comment-text">You can mount it locally with curlftpfs and use SVN on top of it.</div></div>
+    <div class="comment"><span class="author">bob</span>
+      <div class="comment-text">That is exactly what I was thinking, but most people want plug and play.</div></div>
+    </div></body></html>"""
+    md = paser.convert_bytes(html, mimetype="text/html").markdown
+    assert "curlftpfs" in md and "plug and play" in md
+
+
+def test_layout_tables_become_blocks_but_data_tables_stay(paser):
+    html = b"""<html><body><table><tr><td><table><tr><td><p>A long comment paragraph that is laid out
+    with nested tables, as old forums do.</p></td></tr></table></td></tr></table>
+    <table><tr><th>Plan</th><th>Price</th></tr><tr><td>Basic</td><td>9</td></tr></table></body></html>"""
+    md = paser.convert_bytes(html, mimetype="text/html").markdown
+    assert "A long comment paragraph" in md and "| A long" not in md
+    assert "| Plan | Price |" in md
+
+
+def test_page_without_body_tag(paser):
+    html = (b"<!DOCTYPE html><html lang=en><meta charset=utf-8><title>Essay</title>"
+            b"<header><strong>Essay</strong> | <a href=/x>Patreon</a></header>"
+            b"<main><p>The body tag is optional in HTML, and this paragraph must survive parsing.</p></main>")
+    assert "must survive parsing" in paser.convert_bytes(html, mimetype="text/html").markdown
+
+
+def test_signup_widget_and_utility_classes(paser):
+    html = b"""<html><body><main><article><h1>Post</h1><p>Real article text that matters to the reader.</p>
+    <section class="post-email py-10"><h2 class="text-2xl font-bold email-subscribe-heading">Subscribe to updates</h2>
+    <form><input type="email" placeholder="Email address"><button>Subscribe</button></form></section>
+    </article></main></body></html>"""
+    md = paser.convert_bytes(html, mimetype="text/html").markdown
+    assert "Real article text" in md and "Subscribe to updates" not in md
+
+
+def test_heading_stays_with_its_content(paser):
+    html = b"""<html><body><div class="header"><a href="/">Site</a> <a href="/login">Login</a></div>
+    <div class="details"><h3>Douglas Adams</h3><p><strong>Born:</strong> March 11, 1952 in Cambridge, England</p>
+    <div class="description">""" + b"He wrote many books, radio plays, and games, and was a famous humorist. " * 20 + \
+        b"""</div></div></body></html>"""
+    md = paser.convert_bytes(html, mimetype="text/html").markdown
+    assert "Douglas Adams" in md and "Cambridge, England" in md
+
+
+def test_focused_crawl_follows_the_best_links(site):
+    # Doc C is only linked from Doc B, whose text matches the query; within a 4-page budget a
+    # breadth-first crawl spends its pages elsewhere, while a focused crawl reaches it.
+    def reached(**kwargs):
+        with Paser(render="never") as p:
+            return {pg.url.replace(site, "") for pg in
+                    Crawler(p, max_depth=3, max_pages=4, concurrency=1, **kwargs).crawl(site + "/index.html")}
+    assert "/docs/c.html" in reached(query="beta rate limits gamma")
+    assert "/docs/c.html" not in reached()

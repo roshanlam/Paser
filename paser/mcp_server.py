@@ -110,7 +110,7 @@ def search_site(url: str, query: str, max_pages: int = 15, max_depth: int = 2, m
     """
     paser = _get_paser()
     crawler = Crawler(paser, max_pages=max_pages, max_depth=max_depth, include=include,
-                      use_sitemap=use_sitemap, concurrency=6)
+                      use_sitemap=use_sitemap, concurrency=6, query=query)  # follow the most promising links first
     pages = [p for p in crawler.crawl(url) if p.ok]
     if not pages:
         return f"Error: could not read any page starting from {url}"

@@ -1,0 +1,62 @@
+{
+ "wikipedia": {
+  "url": "https://en.wikipedia.org/wiki/Web_crawler",
+  "status": 200,
+  "bytes": 349232
+ },
+ "python_docs": {
+  "url": "https://docs.python.org/3/library/json.html",
+  "status": 200,
+  "bytes": 116296
+ },
+ "github_readme": {
+  "url": "https://github.com/microsoft/markitdown",
+  "status": 200,
+  "bytes": 377677
+ },
+ "mdn": {
+  "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control",
+  "status": 200,
+  "bytes": 250163
+ },
+ "essay": {
+  "url": "https://paulgraham.com/greatwork.html",
+  "status": 200,
+  "bytes": 79767
+ },
+ "ecommerce": {
+  "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+  "status": 200,
+  "bytes": 9279
+ },
+ "forum": {
+  "url": "https://news.ycombinator.com/item?id=8863",
+  "status": 200,
+  "bytes": 99825
+ },
+ "rfc": {
+  "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+  "status": 200,
+  "bytes": 1187554
+ },
+ "install_docs": {
+  "url": "https://docs.astral.sh/uv/getting-started/installation/",
+  "status": 200,
+  "bytes": 88244
+ },
+ "news_blog": {
+  "url": "https://blog.cloudflare.com/markdown-for-agents/",
+  "status": 200,
+  "bytes": 321441
+ },
+ "postgres_docs": {
+  "url": "https://www.postgresql.org/docs/current/sql-createindex.html",
+  "status": 200,
+  "bytes": 54655
+ },
+ "js_quotes": {
+  "url": "https://quotes.toscrape.com/js/",
+  "status": 200,
+  "bytes": 5808
+ }
+}

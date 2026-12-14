@@ -1,0 +1,132 @@
+{
+ "paser (BFS)": {
+  "questions": [
+   {
+    "q": "Where was Albert Einstein born?",
+    "depth": 1,
+    "target_crawled": true,
+    "answer_in_top_passages": true
+   },
+   {
+    "q": "Where was Douglas Adams born?",
+    "depth": 2,
+    "target_crawled": false,
+    "answer_in_top_passages": false
+   },
+   {
+    "q": "Where was Jim Henson born?",
+    "depth": 3,
+    "target_crawled": false,
+    "answer_in_top_passages": false
+   }
+  ],
+  "pages": 30,
+  "seconds": 0.63,
+  "pages_per_sec": 47.9,
+  "tokens": 16443
+ },
+ "paser (best-first, query-guided)": {
+  "questions": [
+   {
+    "q": "Where was Albert Einstein born?",
+    "depth": 1,
+    "target_crawled": true,
+    "answer_in_top_passages": true
+   },
+   {
+    "q": "Where was Douglas Adams born?",
+    "depth": 2,
+    "target_crawled": true,
+    "answer_in_top_passages": true
+   },
+   {
+    "q": "Where was Jim Henson born?",
+    "depth": 3,
+    "target_crawled": true,
+    "answer_in_top_passages": true
+   }
+  ],
+  "pages": 30,
+  "seconds": 0.51,
+  "pages_per_sec": 58.8,
+  "tokens": 16666
+ },
+ "crawl4ai (BFS)": {
+  "questions": [
+   {
+    "q": "Where was Albert Einstein born?",
+    "depth": 1,
+    "target_crawled": true,
+    "answer_in_top_passages": true
+   },
+   {
+    "q": "Where was Douglas Adams born?",
+    "depth": 2,
+    "target_crawled": false,
+    "answer_in_top_passages": false
+   },
+   {
+    "q": "Where was Jim Henson born?",
+    "depth": 3,
+    "target_crawled": false,
+    "answer_in_top_passages": false
+   }
+  ],
+  "pages": 29,
+  "seconds": 3.72,
+  "pages_per_sec": 7.79,
+  "tokens": 12762
+ },
+ "crawl4ai (best-first, query-guided)": {
+  "questions": [
+   {
+    "q": "Where was Albert Einstein born?",
+    "depth": 1,
+    "target_crawled": true,
+    "answer_in_top_passages": true
+   },
+   {
+    "q": "Where was Douglas Adams born?",
+    "depth": 2,
+    "target_crawled": true,
+    "answer_in_top_passages": true
+   },
+   {
+    "q": "Where was Jim Henson born?",
+    "depth": 3,
+    "target_crawled": false,
+    "answer_in_top_passages": false
+   }
+  ],
+  "pages": 30,
+  "seconds": 3.32,
+  "pages_per_sec": 9.04,
+  "tokens": 16878
+ },
+ "scrapy + html2text (BFS)": {
+  "questions": [
+   {
+    "q": "Where was Albert Einstein born?",
+    "depth": 1,
+    "target_crawled": true,
+    "answer_in_top_passages": true
+   },
+   {
+    "q": "Where was Douglas Adams born?",
+    "depth": 2,
+    "target_crawled": false,
+    "answer_in_top_passages": false
+   },
+   {
+    "q": "Where was Jim Henson born?",
+    "depth": 3,
+    "target_crawled": false,
+    "answer_in_top_passages": false
+   }
+  ],
+  "pages": 29,
+  "seconds": 0.98,
+  "pages_per_sec": 29.58,
+  "tokens": 16997
+ }
+}

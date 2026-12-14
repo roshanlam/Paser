@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import heapq
+import itertools
 import os
 import re
 import threading
@@ -13,7 +15,8 @@ from dataclasses import dataclass
 from typing import TYPE_CHECKING, Dict, Iterable, Iterator, List, Optional, Set, Tuple
 from urllib.parse import parse_qsl, urlencode, urldefrag, urlparse, urlunparse
 
-from ._base import ConversionResult, FetchError
+from ._base import ConversionResult, FetchError, Link
+from .chunking import tokenize
 from .html import host_key
 
 if TYPE_CHECKING:
@@ -26,6 +29,41 @@ SKIP_EXTENSIONS = {
     ".css", ".js", ".mjs", ".map", ".woff", ".woff2", ".ttf", ".otf", ".eot",
 }
 _TRACKING = re.compile(r"^(utm_\w+|fbclid|gclid|mc_cid|mc_eid|ref_src|_ga)$", re.I)
+
+
+_PAGINATION_TEXT = re.compile(r"^(next|next page|more|older|older posts|load more|›|»|→|>)\b|^(next|more)\s*[›»→>]", re.I)
+_PAGINATION_URL = re.compile(r"[/?&](page|p|pg|offset|start)[=/]?\d+/?$", re.I)
+
+
+def _url_words(url: str) -> str:
+    p = urlparse(url)
+    return re.sub(r"[/_\-.?=&+%]+", " ", f"{p.path} {p.query}")
+
+
+class LinkScorer:
+    """Focused-crawling priority ("shark search"): how promising is a link for answering `query`?
+
+    Combines query-term overlap with the link's anchor text, its URL words and nearby text, the relevance
+    of the page it was found on, and a bonus for pagination links (lists lead to the items they list).
+    """
+
+    def __init__(self, query: str):
+        self.terms = set(tokenize(query))
+
+    def overlap(self, text: str) -> float:
+        if not self.terms or not text:
+            return 0.0
+        return len(self.terms & set(tokenize(text))) / len(self.terms)
+
+    def page_relevance(self, result: ConversionResult) -> float:
+        return self.overlap(f"{result.title or ''} {result.markdown[:20000]}")
+
+    def score(self, link: Link, depth: int, parent_relevance: float) -> float:
+        pagination = "next" in link.rel.split() or bool(_PAGINATION_TEXT.search(link.text or "")) \
+            or bool(_PAGINATION_URL.search(link.url))
+        return (2.0 * self.overlap(link.text) + 1.5 * self.overlap(_url_words(link.url))
+                + 1.0 * self.overlap(link.context) + 0.5 * parent_relevance
+                + (0.6 if pagination else 0.0) - 0.05 * depth)
 
 
 def normalize_url(url: str) -> str:
@@ -70,6 +108,7 @@ class Crawler:
         use_sitemap: bool = False,
         delay: float = 0.0,
         stay_under_path: bool = False,
+        query: Optional[str] = None,
     ):
         self.paser = paser
         self.max_pages = max_pages
@@ -81,6 +120,7 @@ class Crawler:
         self.use_sitemap = use_sitemap
         self.delay = delay
         self.stay_under_path = stay_under_path
+        self.scorer = LinkScorer(query) if query else None
         self._hosts: Set[str] = set()
         self._prefixes: List[str] = []
         self._last_hit: Dict[str, float] = {}
@@ -127,14 +167,20 @@ class Crawler:
         self._hosts = {host_key(u) for u in starts}
         self._prefixes = [u.rsplit("/", 1)[0] + "/" for u in starts]
         seen: Set[str] = set(starts)
-        frontier: deque = deque((u, 0) for u in starts)
+        # Without a query the frontier is breadth-first; with one it is a priority queue (best link first).
+        frontier = _Frontier(prioritized=self.scorer is not None)
+        for u in starts:
+            frontier.push(u, 0, float("inf"))
         if self.use_sitemap:
             for start in starts:
                 for url in sitemap_urls(self.paser, start, limit=self.max_pages * 2):
                     n = normalize_url(url)
                     if n not in seen and self.should_follow(n):
                         seen.add(n)
-                        frontier.append((n, 1))
+                        priority = 0.0
+                        if self.scorer is not None:
+                            priority = self.scorer.score(Link(n), 1, 0.0)
+                        frontier.push(n, 1, priority)
 
         submitted = 0
         pool = ThreadPoolExecutor(max_workers=self.concurrency)
@@ -142,7 +188,7 @@ class Crawler:
         try:
             while frontier or pending:
                 while frontier and len(pending) < self.concurrency and submitted < self.max_pages:
-                    url, depth = frontier.popleft()
+                    url, depth = frontier.pop()
                     pending[pool.submit(self._fetch, url)] = (url, depth)
                     submitted += 1
                 if not pending:
@@ -158,14 +204,39 @@ class Crawler:
                     if depth == 0 and result.url:  # follow the site across a redirect (e.g. to www.)
                         self._hosts.add(host_key(result.url))
                     if depth < self.max_depth:
+                        relevance = self.scorer.page_relevance(result) if self.scorer else 0.0
                         for link in result.links:
                             n = normalize_url(link.url)
                             if n not in seen and self.should_follow(n):
                                 seen.add(n)
-                                frontier.append((n, depth + 1))
+                                priority = self.scorer.score(link, depth + 1, relevance) if self.scorer else 0.0
+                                frontier.push(n, depth + 1, priority)
                     yield CrawlResult(url, depth, result=result)
         finally:
             pool.shutdown(wait=False, cancel_futures=True)
+
+
+class _Frontier:
+    def __init__(self, prioritized: bool):
+        self.prioritized = prioritized
+        self._fifo: deque = deque()
+        self._heap: list = []
+        self._seq = itertools.count()
+
+    def push(self, url: str, depth: int, priority: float) -> None:
+        if self.prioritized:
+            heapq.heappush(self._heap, (-priority, next(self._seq), url, depth))
+        else:
+            self._fifo.append((url, depth))
+
+    def pop(self) -> Tuple[str, int]:
+        if self.prioritized:
+            _, _, url, depth = heapq.heappop(self._heap)
+            return url, depth
+        return self._fifo.popleft()
+
+    def __bool__(self) -> bool:
+        return bool(self._heap or self._fifo)
 
 
 def _parse_sitemap(data: bytes) -> Tuple[List[str], List[str]]:

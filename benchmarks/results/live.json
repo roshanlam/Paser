@@ -1,0 +1,585 @@
+{
+ "paser": {
+  "js_quotes": {
+   "error": null,
+   "seconds": 1.8889986670110375,
+   "facts": {
+    "The world as we have created it is a process of our thinking": true,
+    "Albert Einstein": true
+   },
+   "tokens": 381
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 0.18365166703006253,
+   "facts": {
+    "\u00a351.77": true,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": true,
+    "In stock (22 available)": true
+   },
+   "tokens": 396
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 0.1404896670137532,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": true,
+    "Subclass of ValueError with the following additional attributes": true,
+    "The start index of doc where parsing failed": true,
+    "When the data being deserialized is not a valid JSON document": true
+   },
+   "tokens": 8207
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 0.08898325002519414,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": true,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "tokens": 4673
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 0.18021345901070163,
+   "facts": {
+    "https://astral.sh/uv/install.sh": true,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "tokens": 1573
+  }
+ },
+ "markitdown": {
+  "js_quotes": {
+   "error": null,
+   "seconds": 0.11139137501595542,
+   "facts": {
+    "The world as we have created it is a process of our thinking": false,
+    "Albert Einstein": false
+   },
+   "tokens": 43
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 0.1004368329886347,
+   "facts": {
+    "\u00a351.77": true,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": true,
+    "In stock (22 available)": true
+   },
+   "tokens": 444
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 0.09082312503596768,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": true,
+    "Subclass of ValueError with the following additional attributes": true,
+    "The start index of doc where parsing failed": true,
+    "When the data being deserialized is not a valid JSON document": true
+   },
+   "tokens": 9901
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 0.07873875001678243,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": true,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "tokens": 4672
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 0.15746508399024606,
+   "facts": {
+    "https://astral.sh/uv/install.sh": true,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "tokens": 3144
+  }
+ },
+ "trafilatura": {
+  "js_quotes": {
+   "error": null,
+   "seconds": 0.12839895900106058,
+   "facts": {
+    "The world as we have created it is a process of our thinking": false,
+    "Albert Einstein": false
+   },
+   "tokens": 7
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 0.09619937499519438,
+   "facts": {
+    "\u00a351.77": true,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": true,
+    "In stock (22 available)": true
+   },
+   "tokens": 395
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 0.1024218340171501,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": true,
+    "Subclass of ValueError with the following additional attributes": true,
+    "The start index of doc where parsing failed": true,
+    "When the data being deserialized is not a valid JSON document": true
+   },
+   "tokens": 8704
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 0.08628733298974112,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": true,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "tokens": 2645
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 0.13387074996717274,
+   "facts": {
+    "https://astral.sh/uv/install.sh": false,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "tokens": 1277
+  }
+ },
+ "crawl4ai": {
+  "js_quotes": {
+   "error": null,
+   "seconds": 1.310682707990054,
+   "facts": {
+    "The world as we have created it is a process of our thinking": true,
+    "Albert Einstein": true
+   },
+   "tokens": 365
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 0.45251245802501217,
+   "facts": {
+    "\u00a351.77": true,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": true,
+    "In stock (22 available)": true
+   },
+   "tokens": 381
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 0.43652145797386765,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": true,
+    "Subclass of ValueError with the following additional attributes": true,
+    "The start index of doc where parsing failed": true,
+    "When the data being deserialized is not a valid JSON document": true
+   },
+   "tokens": 10364
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 0.5006162500358187,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": true,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "tokens": 2909
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 0.45908800000324845,
+   "facts": {
+    "https://astral.sh/uv/install.sh": true,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "tokens": 2270
+  }
+ },
+ "readability-lxml": {
+  "js_quotes": {
+   "error": null,
+   "seconds": 0.09546766598941758,
+   "facts": {
+    "The world as we have created it is a process of our thinking": false,
+    "Albert Einstein": false
+   },
+   "tokens": 5
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 0.09761016699485481,
+   "facts": {
+    "\u00a351.77": true,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": true,
+    "In stock (22 available)": true
+   },
+   "tokens": 365
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 0.09812270797556266,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": false,
+    "Subclass of ValueError with the following additional attributes": false,
+    "The start index of doc where parsing failed": false,
+    "When the data being deserialized is not a valid JSON document": false
+   },
+   "tokens": 1365
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 0.15286187501624227,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": true,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "tokens": 2368
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 0.13716370798647404,
+   "facts": {
+    "https://astral.sh/uv/install.sh": true,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "tokens": 1116
+  }
+ },
+ "newspaper4k": {
+  "js_quotes": {
+   "error": null,
+   "seconds": 1.0038652500370517,
+   "facts": {
+    "The world as we have created it is a process of our thinking": false,
+    "Albert Einstein": false
+   },
+   "tokens": 15
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 0.23799295903882012,
+   "facts": {
+    "\u00a351.77": true,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": true,
+    "In stock (22 available)": true
+   },
+   "tokens": 298
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 0.21719516697339714,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": false,
+    "Subclass of ValueError with the following additional attributes": false,
+    "The start index of doc where parsing failed": false,
+    "When the data being deserialized is not a valid JSON document": false
+   },
+   "tokens": 1652
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 0.571206665947102,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": true,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "tokens": 1575
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 0.6238211250165477,
+   "facts": {
+    "https://astral.sh/uv/install.sh": false,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "tokens": 591
+  }
+ },
+ "html2text": {
+  "js_quotes": {
+   "error": null,
+   "seconds": 0.10096941702067852,
+   "facts": {
+    "The world as we have created it is a process of our thinking": false,
+    "Albert Einstein": false
+   },
+   "tokens": 65
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 0.11843895795755088,
+   "facts": {
+    "\u00a351.77": true,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": true,
+    "In stock (22 available)": true
+   },
+   "tokens": 476
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 0.0771767909754999,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": true,
+    "Subclass of ValueError with the following additional attributes": true,
+    "The start index of doc where parsing failed": true,
+    "When the data being deserialized is not a valid JSON document": true
+   },
+   "tokens": 9632
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 0.13101962499786168,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": true,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "tokens": 19293
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 0.1471347080077976,
+   "facts": {
+    "https://astral.sh/uv/install.sh": true,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "tokens": 3721
+  }
+ },
+ "goose3": {
+  "js_quotes": {
+   "error": null,
+   "seconds": 0.10307412501424551,
+   "facts": {
+    "The world as we have created it is a process of our thinking": false,
+    "Albert Einstein": false
+   },
+   "tokens": 4
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 0.11207199998898432,
+   "facts": {
+    "\u00a351.77": false,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": false,
+    "In stock (22 available)": false
+   },
+   "tokens": 266
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 0.21181750000687316,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": true,
+    "Subclass of ValueError with the following additional attributes": false,
+    "The start index of doc where parsing failed": false,
+    "When the data being deserialized is not a valid JSON document": true
+   },
+   "tokens": 4070
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 0.2730500000179745,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": false,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "tokens": 1574
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 0.15765974996611476,
+   "facts": {
+    "https://astral.sh/uv/install.sh": false,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "tokens": 580
+  }
+ },
+ "inscriptis": {
+  "js_quotes": {
+   "error": null,
+   "seconds": 0.10552558302879333,
+   "facts": {
+    "The world as we have created it is a process of our thinking": false,
+    "Albert Einstein": false
+   },
+   "tokens": 25
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 0.11604100000113249,
+   "facts": {
+    "\u00a351.77": true,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": true,
+    "In stock (22 available)": true
+   },
+   "tokens": 452
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 0.06903508299728855,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": true,
+    "Subclass of ValueError with the following additional attributes": true,
+    "The start index of doc where parsing failed": true,
+    "When the data being deserialized is not a valid JSON document": true
+   },
+   "tokens": 8162
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 0.08425033302046359,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": true,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "tokens": 8764
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 0.09677883400581777,
+   "facts": {
+    "https://astral.sh/uv/install.sh": true,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "tokens": 2657
+  }
+ },
+ "html-to-markdown": {
+  "js_quotes": {
+   "error": null,
+   "seconds": 0.10704375000204891,
+   "facts": {
+    "The world as we have created it is a process of our thinking": false,
+    "Albert Einstein": false
+   },
+   "tokens": 45
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 0.09213399997679517,
+   "facts": {
+    "\u00a351.77": true,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": true,
+    "In stock (22 available)": true
+   },
+   "tokens": 772
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 0.05770145799033344,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": true,
+    "Subclass of ValueError with the following additional attributes": true,
+    "The start index of doc where parsing failed": true,
+    "When the data being deserialized is not a valid JSON document": true
+   },
+   "tokens": 9627
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 0.08070245798444375,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": true,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "tokens": 18066
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 0.12308712501544505,
+   "facts": {
+    "https://astral.sh/uv/install.sh": true,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "tokens": 3136
+  }
+ },
+ "jina-reader": {
+  "js_quotes": {
+   "error": null,
+   "seconds": 0.4014030830003321,
+   "facts": {
+    "The world as we have created it is a process of our thinking": false,
+    "Albert Einstein": false
+   },
+   "tokens": 110
+  },
+  "ecommerce": {
+   "error": null,
+   "seconds": 3.3076648749993183,
+   "facts": {
+    "\u00a351.77": true,
+    "This now-classic collection of poetry and drawings from Shel Silverstein": true,
+    "a897fe39b1053632": true,
+    "In stock (22 available)": true
+   },
+   "tokens": 455
+  },
+  "python_docs": {
+   "error": null,
+   "seconds": 3.011480917048175,
+   "facts": {
+    "JSON (JavaScript Object Notation), specified by RFC 7159": true,
+    "Subclass of ValueError with the following additional attributes": true,
+    "The start index of doc where parsing failed": true,
+    "When the data being deserialized is not a valid JSON document": true
+   },
+   "tokens": 9473
+  },
+  "news_blog": {
+   "error": null,
+   "seconds": 3.840099083026871,
+   "facts": {
+    "This blog post you're reading takes 16,180 tokens in HTML and 3,150 tokens when converted to markdown": true,
+    "Content-Signal: ai-train=yes, search=yes, ai-input=yes": true,
+    "This feature is available today in Beta at no cost for Pro, Business and Enterprise plans": true
+   },
+   "tokens": 2610
+  },
+  "install_docs": {
+   "error": null,
+   "seconds": 4.114671416988131,
+   "facts": {
+    "https://astral.sh/uv/install.sh": true,
+    "uv is available in the core Homebrew packages": true,
+    "If you need to remove uv from your system, follow these steps": true
+   },
+   "tokens": 1878
+  }
+ }
+}
